@@ -1,0 +1,5 @@
+# 大文件资料，不纳入仓库
+resource/
+site/resource
+# 系统文件
+.DS_Store
