@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import type { Question } from '@/content'
-import { choiceAnswer, topicMap, paperMap, typeLabel } from '@/content'
+import { choiceAnswer, topicMap, paperMap, typeLabel, assetUrl } from '@/content'
 import ZoomImg from './ZoomImg.vue'
 
 const props = withDefaults(defineProps<{
@@ -68,7 +68,7 @@ const questionSourceTag = computed(() => (props.q.source?.pdf ? `原卷 P${props
     </div>
 
     <div v-if="q.images.length" class="qimages">
-      <ZoomImg v-for="(img, i) in q.images" :key="img" :src="'/' + img" :alt="`第 ${q.number} 题配图 ${i + 1}`" />
+      <ZoomImg v-for="(img, i) in q.images" :key="img" :src="assetUrl(img)" :alt="`第 ${q.number} 题配图 ${i + 1}`" />
     </div>
 
     <!-- 选择题 -->
@@ -87,7 +87,7 @@ const questionSourceTag = computed(() => (props.q.source?.pdf ? `原卷 P${props
         <span class="opt-text">
           <template v-if="opt.text">{{ opt.text }}</template>
           <template v-else-if="q.optionImages && q.optionImages[opt.key]">
-            <ZoomImg :src="'/' + q.optionImages[opt.key]" :alt="`选项 ${opt.key}`" />
+            <ZoomImg :src="assetUrl(q.optionImages[opt.key])" :alt="`选项 ${opt.key}`" />
           </template>
           <template v-else>（见图）</template>
         </span>

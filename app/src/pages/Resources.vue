@@ -14,7 +14,6 @@ const total = resourceGroups.reduce((s, g) => s + g.items.length, 0)
         <h1>原版资料库 · 共 {{ total }} 份 PDF</h1>
         <div class="sub">核心考点、培优卷、期末真题、模拟卷、考题猜想、考点串讲与速记清单都在这里；点击即可在站内阅读器打开（支持目录、全文搜索、缩放与断点续读）。</div>
       </div>
-      <a class="btn" href="/resource/7%E4%B8%8A/" target="_blank">直接打开资源目录</a>
     </div>
 
     <div class="card tight mb-16" style="background: var(--gold-soft); border-color: #e6d2a8">

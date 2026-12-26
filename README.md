@@ -116,20 +116,20 @@ python3 scripts/build_resources.py   # 扫描 resource/7上 生成资料目录 r
 
 | 用途 | 目录 | 来源 |
 |---|---|---|
-| 云端 git 仓库 | 如 `/srv/geo-atlas` | 云端 `git clone` |
-| PDF 等原始资料 | 如 `/root/data-resource/geography/`（下含 `7上/...`） | 本地电脑运行 `./sync-resources.sh` 同步（已在 `.gitignore`，不随 git 走） |
-| Nginx 站点根目录 | 如 `/var/www/geo-atlas` | 云端运行 `./release.sh` 构建并发布 |
+| 云端 git 仓库 | `/root/paseo-agent/geography` | 云端 `git clone` / `git pull` |
+| PDF 等原始资料 | `/root/data-resource/geography/`（下含 `7上/...`） | 本地电脑运行 `./sync-resources.sh` 同步（已在 `.gitignore`，不随 git 走） |
+| Nginx 站点根目录 | `/var/www/geography`（对外访问 `/geography/`） | 云端运行 `./release.sh` 构建并发布 |
 
-> 资源目录与 git 仓库目录相互独立；同步目标写在本地 `.deploy.env` 的 `REMOTE_DIR` 中，Nginx 的 `/resource/` alias 指向同一目录即可。
+> 资源目录与 git 仓库目录相互独立；同步目标写在本地 `.deploy.env` 的 `REMOTE_DIR` 中，Nginx 的 `/geography/resource/` alias 指向同一目录即可。
 
 ### 首次准备（服务器）
 
-- 安装 Node ≥ 20.19（或 ≥ 22.12）、python3、rsync、nginx。
+- 安装 Node ≥ 20.19（或 ≥ 22.12）、python3、rsync、nginx；若系统默认 Node 偏旧，`release.sh` 会自动挑选 `/usr/local/node-*` 或 nvm 下的合规版本。
 - 拉取代码并允许发布目录写入：
 
 ```bash
-git clone <仓库地址> /srv/geo-atlas
-sudo mkdir -p /var/www/geo-atlas && sudo chown -R "$USER" /var/www/geo-atlas
+git clone <仓库地址> /root/paseo-agent/geography
+mkdir -p /var/www/geography
 ```
 
 ### 1）资源同步（在本地电脑执行）
@@ -163,47 +163,55 @@ DEPLOY_CONF=/path/to/other.env ./sync-resources.sh   # 可选：使用其它配�
 
 ### 2）产物构建并发布（在云端仓库目录执行）
 
+默认按 `/geography/` 子路径构建，并发布到 `/var/www/geography`（适配 `/etc/nginx/default.d/geography.conf` 的二级目录站点）：
+
 ```bash
-cd /srv/geo-atlas
-./release.sh                              # 校验内容 → npm ci → npm run build → 发布到 /var/www/geo-atlas
-./release.sh /data/www/geo-atlas          # 或指定其它 Nginx 站点目录
+cd /root/paseo-agent/geography
+./release.sh                              # 构建（base=/geography/）→ 发布到 /var/www/geography
+./release.sh /data/www/geography          # 或自定义 Nginx 站点目录
+SITE_BASE=/ ./release.sh                  # 若独立域名根路径部署
 SKIP_INSTALL=1 ./release.sh               # 跳过 npm ci，复用已有 node_modules
 ```
 
-脚本会：校验内容包（若仓库下存在 `resource/`）→ 安装依赖并构建 → 将 `app/dist` 同步到 Nginx 目录（`rsync --delete`，旧文件自动清理）。
+脚本会：自动挑选满足版本要求的 Node（如 `/usr/local/node-v24.24.0`）→ 校验内容包（若存在 `resource/`）→ 安装依赖并按 `VITE_BASE` 构建 → 将 `app/dist` 同步到发布目录（`rsync --delete`，旧文件自动清理）。
 
-### Nginx 配置
+### Nginx 配置（`/geography/` 子目录部署）
 
 ```nginx
-server {
-    listen 80;
-    server_name geo.example.com;
+# /etc/nginx/default.d/geography.conf（server 块内 include）
+location = /geography {
+    return 301 /geography/;
+}
 
-    root /var/www/geo-atlas;
+# 资料 PDF：指向资源同步目录，Nginx 原生支持 Range/206
+location /geography/resource/ {
+    alias /root/data-resource/geography/;
+    add_header Accept-Ranges bytes;
+    expires 7d;
+}
+
+# 带 hash 的构建产物可长期缓存
+location ~ ^/geography/assets/ {
+    root /var/www;
+    expires 30d;
+    access_log off;
+}
+
+# 前端静态文件 + SPA history 路由回退
+location /geography/ {
+    root /var/www;
     index index.html;
-
-    location /assets/ { try_files $uri =404; expires 30d; }
-    location /media/  { try_files $uri =404; expires 30d; }
-
-    # PDF 原始资料（Nginx 原生支持 Range/206，大文件按需加载）
-    # 指向本地 .deploy.env 中的 REMOTE_DIR（示例：/root/data-resource/geography/）
-    location /resource/ {
-        alias /root/data-resource/geography/;
-        add_header Accept-Ranges bytes;
-        expires 7d;
-    }
-
-    # SPA history 路由回退
-    location / { try_files $uri $uri/ /index.html; }
+    try_files $uri $uri/ /geography/index.html;
+    expires -1;
+    add_header Cache-Control "no-cache";
 }
 ```
 
 ```bash
 sudo nginx -t && sudo systemctl reload nginx
-sudo certbot --nginx -d geo.example.com   # 可选：HTTPS
 ```
 
-验收：`curl -I https://geo.example.com/exams` 返回 200；`curl -I -H "Range: bytes=0-99" "https://geo.example.com/resource/7%E4%B8%8A/<任一PDF>"` 返回 206。
+验收：`curl -I http://<服务器>/geography/exams` 返回 200；`curl -I -H "Range: bytes=0-99" "http://<服务器>/geography/resource/7%E4%B8%8A/<任一PDF>"` 返回 206。
 
 ### 日常更新
 

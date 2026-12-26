@@ -114,3 +114,9 @@ export const fmtDuration = (sec: number) => {
   const m = Math.floor(sec / 60), s = Math.floor(sec % 60)
   return `${m}:${String(s).padStart(2, '0')}`
 }
+
+/** 拼接带部署子路径的静态资源地址（本地根路径 / 与服务器子路径 /geography/ 通用） */
+export const assetUrl = (p: string) => {
+  const base = (import.meta.env.BASE_URL || '/').replace(/\/+$/, '/')
+  return base + p.replace(/^\/+/, '')
+}

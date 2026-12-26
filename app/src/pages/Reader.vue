@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, shallowRef, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { resourceGroups, resourceByRel } from '@/content'
+import { resourceGroups, resourceByRel, assetUrl } from '@/content'
 import { useProgress } from '@/stores/progress'
 import { toast } from '@/ui'
 
@@ -37,7 +37,7 @@ let scriptLoading: Promise<any> | null = null
 
 const rel = computed(() => String(route.query.rel || ''))
 const title = computed(() => resourceByRel.get(rel.value)?.name || rel.value.split('/').pop()?.replace('.pdf', '') || 'PDF 阅读器')
-const pdfUrl = computed(() => '/resource/' + encodeURIComponent('7上') + '/' + rel.value.split('/').map(encodeURIComponent).join('/'))
+const pdfUrl = computed(() => assetUrl('resource/' + encodeURIComponent('7上') + '/' + rel.value.split('/').map(encodeURIComponent).join('/')))
 const zoomPct = computed(() => Math.round(effScale.value * 100))
 const allItems = computed(() => resourceGroups.flatMap(g => g.items))
 
@@ -54,9 +54,9 @@ async function ensurePdfJs() {
   if ((window as any).pdfjsLib) return (window as any).pdfjsLib
   if (!scriptLoading) {
     scriptLoading = (async () => {
-      if (!(window as any).pdfjsLib) await loadScript('/pdf/pdf.min.js')
+      if (!(window as any).pdfjsLib) await loadScript(assetUrl('pdf/pdf.min.js'))
       const lib = (window as any).pdfjsLib
-      lib.GlobalWorkerOptions.workerSrc = '/pdf/pdf.worker.min.js'
+      lib.GlobalWorkerOptions.workerSrc = assetUrl('pdf/pdf.worker.min.js')
       return lib
     })()
   }
