@@ -511,28 +511,87 @@ def infer_choice_answer(text):
     return ""
 
 
+TAIL_CUT_RE = re.compile(
+    r"(?:"
+    r"第\s*[ⅡIⅠ]{1,2}\s*卷"
+    r"|(?:阅读|读|根据|结合)(?:下列|下面|以下|图文|所示|图中)?[^。]{0,18}?(?:完成下面?小题|完成下列各题|回答下列(?:问题|各题))"
+    r"|(?:读图|读表|看图)[，,]\s*完成下面?小题"
+    r"|据此完成下面?小题"
+    r"|完成下面小题"
+    r"|材料\s*[一二三四][：:]"
+    r"|(?:重难点|考点|易错点)\s*\d+"
+    r")"
+)
+
+
+def trim_explanation(expl):
+    """去掉解析末尾误并进来的后续材料/下一题说明。"""
+    if not expl:
+        return ""
+    m = TAIL_CUT_RE.search(expl)
+    if m and m.start() >= 12:
+        expl = expl[:m.start()]
+    return expl.strip().strip("；;，, ")
+
+
 def distribute_grouped(questions):
     """解析版中同一材料的多道选择题常合并给出答案：如【答案】5．C 6．A 7．C。
-    这里按题号重建答案与解析映射并回填到各题。"""
+    按每个答案块自身的题号拆分答案与解析，避免把相邻单题解析/材料混进来。"""
     maxn = max([q["number"] for q in questions] or [0])
     ans_map = {}
+    seg = {}
+
+    def add_seg(n, text):
+        text = trim_explanation(text)
+        if 1 <= n <= maxn and len(text) >= 4 and n not in seg:
+            seg[n] = text
+
     for q in questions:
-        for num_s, letter in ANS_PAIR_RE.findall(q.get("answerRaw", "")):
+        raw = q.get("answerRaw", "")
+        pairs = []
+        for num_s, letter in ANS_PAIR_RE.findall(raw):
             num = int(num_s)
             if 1 <= num <= maxn:
                 ans_map.setdefault(num, letter)
-    corpus = "\n".join(q.get("explanation", "") for q in questions if q.get("explanation"))
-    marks = []
-    expect = 1
-    for m in re.finditer(r"(?<!\d)(\d{1,2})\s*[．.]\s*", corpus):
-        num = int(m.group(1))
-        if expect <= num <= maxn:
-            marks.append((m.start(), m.end(), num))
-            expect = num + 1
-    seg = {}
-    for i, (st, en, num) in enumerate(marks):
-        end = marks[i + 1][0] if i + 1 < len(marks) else len(corpus)
-        seg[num] = corpus[en:end].strip()
+                if num not in pairs:
+                    pairs.append(num)
+        expl = (q.get("explanation") or "").strip()
+        if not expl:
+            continue
+        if len(pairs) >= 2:
+            found = []
+            pos = 0
+            for n in sorted(pairs):
+                m = re.search(rf"(?<!\d){n}\s*[．.]\s*", expl[pos:])
+                if m:
+                    st = pos + m.start()
+                    en = pos + m.end()
+                    found.append((st, en, n))
+                    pos = en
+            if not found:
+                # 答案行编号与解析内编号不一致时（个别易错题试卷），改按解析自身的连续题号拆分
+                cand = []
+                for m in re.finditer(r"(?<!\d)(\d{1,2})\s*[．.]\s*", expl):
+                    n = int(m.group(1))
+                    if 1 <= n <= maxn and (not cand or n == cand[-1][2] + 1):
+                        cand.append((m.start(), m.end(), n))
+                if len(cand) >= 2 or (len(cand) == 1 and cand[0][2] != q["number"]):
+                    found = cand
+            if found:
+                for i, (st, en, n) in enumerate(found):
+                    end = found[i + 1][0] if i + 1 < len(found) else len(expl)
+                    add_seg(n, expl[en:end])
+                prefix = expl[:found[0][0]].strip()
+                first = found[0][2]
+                if len(prefix) >= 4 and first in seg:
+                    seg[first] = prefix + seg[first]
+            else:
+                add_seg(q["number"], expl)
+        else:
+            txt = re.sub(r"^\s*\d{1,2}\s*[．.]\s*", "", expl)
+            target = pairs[0] if pairs and pairs[0] != q["number"] else q["number"]
+            add_seg(target, txt)
+
     for q in questions:
         n = q["number"]
         if q["type"] == "choice":
@@ -544,14 +603,17 @@ def distribute_grouped(questions):
                     q["answer"] = a
         if n in seg and len(seg[n]) > 8:
             q["explanation"] = seg[n]
-        elif not q.get("explanation") and n in seg:
-            q["explanation"] = seg[n]
+        elif q.get("explanation"):
+            q["explanation"] = trim_explanation(q["explanation"])
 
 
 def main():
     only = None
     if "--only" in sys.argv:
         only = sys.argv[sys.argv.index("--only") + 1]
+    out = OUT
+    if "--out" in sys.argv:
+        out = sys.argv[sys.argv.index("--out") + 1]
     sources = build_sources()
     all_q = []
     for src in sources:
@@ -565,9 +627,9 @@ def main():
         for q in qs:
             q["_src"] = src
         all_q.extend(qs)
-    with open(OUT, "w") as f:
+    with open(out, "w") as f:
         json.dump(all_q, f, ensure_ascii=False, indent=1)
-    print("total", len(all_q), "->", OUT)
+    print("total", len(all_q), "->", out)
 
 
 if __name__ == "__main__":
