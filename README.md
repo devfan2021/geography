@@ -211,6 +211,9 @@ location /geography/ {
 sudo nginx -t && sudo systemctl reload nginx
 ```
 
+> 权限提示：`/root` 默认权限为 `550`，nginx 进程无法穿越到 `/root/data-resource/...`（会返回 403）。需执行一次：
+> `setfacl -m u:nginx:--x /root`（仅授予 nginx 穿越权限，不能列举 `/root` 目录内容）。ACL 随文件系统持久保存。
+
 验收：`curl -I http://<服务器>/geography/exams` 返回 200；`curl -I -H "Range: bytes=0-99" "http://<服务器>/geography/resource/7%E4%B8%8A/<任一PDF>"` 返回 206。
 
 ### 日常更新
