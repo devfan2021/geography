@@ -1,0 +1,567 @@
+#!/usr/bin/env python3
+"""从 resource/7上 的文字版 PDF 中抽取选择/综合题（题干、选项、答案、解析、配图）。
+
+用法：
+    /tmp/geovenv/bin/python scripts/extract_pdf.py [--only paperId]
+输出：
+    /tmp/geo_raw.json           抽取的原始题目（含 paper 归属）
+    app/public/media/7a/...     裁切出的题目配图
+说明：依赖 PyMuPDF（pip install pymupdf），仅构建期使用。
+"""
+import glob
+import hashlib
+import json
+import math
+import os
+import re
+import sys
+
+import pymupdf
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RES = os.path.join(ROOT, "resource", "7上")
+MEDIA_DIR = os.path.join(ROOT, "app", "public", "media", "7a")
+OUT = "/tmp/geo_raw.json"
+
+JUNK_PATTERNS = [
+    r"^学科网（北京）股份有限公司$",
+    r"^上海学习资料",
+    r"^\d{1,3}$",
+    r"^【公众号[:：]",
+    r"^更多.*(下载|关注)",
+    r"^第\s*\d+\s*页",
+    r"^\d+\s*/\s*\d+$",
+    r"^七年级地理上册单元测试卷",
+    r"^（考试时间",
+    r"^学校[:：]",
+    r"^评卷人",
+    r"^得分$",
+    r"^注：每届",
+    r"^微信公众号",
+    r"^微信搜索",
+    r"^关注.*公众号",
+]
+JUNK_RE = [re.compile(p) for p in JUNK_PATTERNS]
+SECTION_RE = re.compile(r"^[一二三四五六七八九十]+\s*、\s*(单选题|选择题|填空题|解答题|综合题)")
+QSTART_RE = re.compile(r"^(\d{1,2})\s*[．.]\s*(.*)$")
+PART_RE = re.compile(r"^第\s*[ⅠⅡI]+\s*卷")
+MARKER_RE = re.compile(r"【(答案|详解|解析|分析|点睛|点评|知识点|素养|考查|命题意图|试题分析)】")
+
+
+def build_sources():
+    peiyou = os.path.join(RES, "2026-2027学年上海七年级地理上学期期末复习培优卷")
+    final_dir = os.path.join(RES, "7A期末地理复习")
+    drill_dir = os.path.join(final_dir, "7A地理模拟卷易错题")
+    sim_dir = os.path.join(final_dir, "2025-2026学年7A地理期末模拟题")
+
+    def pick(pattern, base):
+        hits = glob.glob(os.path.join(base, pattern))
+        if not hits:
+            raise FileNotFoundError(pattern)
+        return sorted(hits)[0]
+
+    src = []
+    units = ["第一单元", "第二单元", "第三单元", "第四单元", "第五单元"]
+    for i, u in enumerate(units, 1):
+        src.append(dict(
+            paperId=f"unit{i}", kind="unit", unit=i, minutes=60,
+            title=f"第{'一二三四五'[i-1]}单元 · 达标卷（培优）",
+            subtitle=f"{u} 期末复习培优卷",
+            pdf=pick(f"{u}*解析版）.pdf", peiyou),
+            sourceName="2026-2027上海七年级地理上学期期末复习培优卷",
+        ))
+    src.append(dict(
+        paperId="final2425", kind="final", unit=None, minutes=60, fullScore=100,
+        title="2024-2025 学年七年级地理期末测试卷",
+        subtitle="期末整卷 · 60 分钟 / 100 分",
+        pdf=pick("*2024-2025学年度初中地理七年级上学期期末测试卷（解析版）.pdf", final_dir),
+        sourceName="2024-2025学年度初中地理七年级上学期期末测试卷",
+    ))
+    src.append(dict(
+        paperId="mock2526", kind="mock", unit=None, minutes=60, fullScore=100,
+        title="2025-2026 学年七年级地理期末模拟卷",
+        subtitle="期末模拟 · 达标卷 · 60 分钟 / 100 分",
+        pdf=pick("*全解全析*.pdf", sim_dir),
+        sourceName="2025-2026学年7A地理期末模拟题·达标卷",
+    ))
+    drill_names = [
+        ("drill01", "考题猜想 01 · 常考点巩固", "16 大考点 · 28 题训练", "*考题猜想01*解析版*.pdf"),
+        ("drill02", "考题猜想 02 · 重难点攻关", "16 大考点 · 32 题训练", "*考题猜想02*解析版*.pdf"),
+        ("drill03", "考题猜想 03 · 易错点梳理", "13 大易错点 · 25 题训练", "*考题猜想03*解析版*.pdf"),
+    ]
+    for pid, title, subtitle, pat in drill_names:
+        src.append(dict(
+            paperId=pid, kind="drill", unit=None, minutes=45,
+            title=title, subtitle=subtitle,
+            pdf=pick(pat, drill_dir),
+            sourceName="7A地理模拟卷易错题·考题猜想",
+        ))
+    return src
+
+
+def line_text(line):
+    return "".join(s["text"] for s in line["spans"]).strip()
+
+
+def extract_lines(doc):
+    lines = []
+    for pno, page in enumerate(doc, 1):
+        d = page.get_text("dict")
+        page_lines = []
+        for b in d["blocks"]:
+            if b.get("type") != 0:
+                continue
+            for ln in b["lines"]:
+                t = line_text(ln)
+                if not t:
+                    continue
+                if any(r.search(t) for r in JUNK_RE):
+                    continue
+                x0, y0, x1, y1 = ln["bbox"]
+                page_lines.append(dict(page=pno, text=t, x0=x0, y0=y0, x1=x1, y1=y1, h=y1 - y0))
+        lines.extend(page_lines)
+    return lines
+
+
+def clean_spaces(txt):
+    txt = re.sub(r"\u3000+", " ", txt)
+    txt = re.sub(r" {2,}", " ", txt)
+    return txt.strip()
+
+
+def join_lines(parts):
+    out = ""
+    for t in parts:
+        t = t.strip()
+        if not t:
+            continue
+        if out and out[-1].isascii() and out[-1].isalnum() and t[0].isascii() and t[0].isalnum():
+            out += " "
+        out += t
+    return out
+
+
+def split_markers(text):
+    """把【答案】/【详解】等标记切分出来，返回 dict。"""
+    res = {}
+    ms = list(MARKER_RE.finditer(text))
+    for i, m in enumerate(ms):
+        key = m.group(1)
+        end = ms[i + 1].start() if i + 1 < len(ms) else len(text)
+        val = text[m.end():end].strip()
+        if key not in res:
+            res[key] = val
+    return res
+
+
+def parse_options(text):
+    """从题干+选项混合文本中切出选项，返回 (stem, options) 或 (text, None)。"""
+    # 从后往前找 A．位置，要求其后 B C D 按序出现且各选项不长
+    candidates = [m.start() for m in re.finditer(r"A\s*[．.]", text)]
+    for pos in reversed(candidates):
+        tail = text[pos:]
+        m = re.match(
+            r"A\s*[．.]\s*(.*?)\s*B\s*[．.]\s*(.*?)\s*C\s*[．.]\s*(.*?)\s*D\s*[．.]\s*(.*)$",
+            tail, re.S)
+        if not m:
+            continue
+        texts = [m.group(i).strip() for i in range(1, 5)]
+        if any(len(t) > 160 for t in texts):
+            continue
+        stem = text[:pos].strip()
+        if len(stem) < 4:
+            continue
+        # 选项文本中不应再出现题号
+        if re.search(r"\n?\d{1,2}[．.]\s*\S", texts[3]):
+            continue
+        return stem, texts
+    return text, None
+
+
+def split_subparts(text):
+    """按 (1)(2)... 拆分，返回 {num: text}。只接受从 1 开始连续递增的编号序列。"""
+    norm = text.replace("（", "(").replace("）", ")")
+    ms = list(re.finditer(r"\((\d{1,2})\)\s*", norm))
+    if not ms:
+        return {}
+    best = []
+    for i, m in enumerate(ms):
+        if int(m.group(1)) != 1:
+            continue
+        seq = [m]
+        expect = 2
+        for m2 in ms[i + 1:]:
+            if int(m2.group(1)) == expect:
+                seq.append(m2)
+                expect += 1
+        if len(seq) > len(best):
+            best = seq
+    if not best:
+        return {}
+    out = {}
+    for i, m in enumerate(best):
+        end = best[i + 1].start() if i + 1 < len(best) else len(norm)
+        out[i + 1] = norm[m.end():end].strip()
+    return out
+
+
+def image_area_filter(info):
+    x0, y0, x1, y1 = info["bbox"]
+    w, h = x1 - x0, y1 - y0
+    return w >= 45 and h >= 32
+
+
+def render_image(doc, page_no, bbox, out_base, zoom=2.0):
+    page = doc[page_no - 1]
+    x0, y0, x1, y1 = bbox
+    pad = 3
+    rect = pymupdf.Rect(max(0, x0 - pad), max(0, y0 - pad),
+                        min(page.rect.width, x1 + pad), min(page.rect.height, y1 + pad))
+    w = rect.width
+    z = min(3.0, max(1.8, 900.0 / max(1.0, w)))
+    pix = page.get_pixmap(matrix=pymupdf.Matrix(z, z), clip=rect, alpha=False)
+    fname = out_base + ".jpg"
+    pix.save(fname, jpg_quality=86)
+    return fname
+
+
+def build_subjective(q, body, answer_raw, explanation):
+    """把填空/材料/综合题整理为统一结构：type=fill 或 comprehensive，带 subQuestions。"""
+    q["options"] = []
+    q["answer"] = answer_raw
+    norm_ans = answer_raw.replace("（", "(").replace("）", ")")
+    ans_parts = split_subparts(norm_ans)
+    body_parts = split_subparts(body)
+    expl_parts = split_subparts(explanation)
+    has_sub = bool(ans_parts and len(ans_parts) >= 1 and any(k == 1 for k in ans_parts))
+    def clean(txt):
+        txt = re.sub(r"[（(]\s*\d+\s*分\s*[)）]", "", txt)
+        txt = re.sub(r"[（(]\s*共\s*\d+\s*分\s*[)）]", "", txt)
+        return re.sub(r"\s{2,}", " ", txt).strip()
+
+    body = clean_spaces(clean(body))
+    if has_sub:
+        q["type"] = "comprehensive"
+        # 材料与小问拆分
+        m = re.search(r"[（(]1[)）]", body)
+        if m:
+            q["material"] = body[:m.start()].strip()
+            prompts = body_parts
+        else:
+            q["material"] = body.strip()
+            prompts = {}
+        nums = sorted(set(ans_parts.keys()) | set(prompts.keys()))
+        subs = []
+        for n in nums:
+            prompt = prompts.get(n, "")
+            ans = ans_parts.get(n, "")
+            exp = expl_parts.get(n, "")
+            subs.append(dict(no=n, prompt=prompt or "（见材料）", answer=ans, explanation=exp))
+        q["subQuestions"] = subs
+        q["stem"] = q["material"]
+    else:
+        q["type"] = "fill"
+        q["stem"] = body.strip()
+        q["material"] = body.strip()
+        q["subQuestions"] = []
+        q.pop("material", None)
+
+
+def parse_paper(src, only=None):
+    doc = pymupdf.open(src["pdf"])
+    lines = extract_lines(doc)
+    # 每页嵌入图片
+    page_imgs = {}
+    for pno, page in enumerate(doc, 1):
+        infos = [x for x in page.get_image_info(xrefs=True) if image_area_filter(x)]
+        # 去重（同页同位置）
+        seen = set()
+        uniq = []
+        for x in infos:
+            key = tuple(round(v, 1) for v in x["bbox"])
+            if key in seen:
+                continue
+            seen.add(key)
+            uniq.append(dict(page=pno, bbox=list(x["bbox"])))
+        uniq.sort(key=lambda x: (round(x["bbox"][1], 1), round(x["bbox"][0], 1)))
+        page_imgs[pno] = uniq
+
+    # 切分 section 与题目
+    sections = []  # {kind, title, heading_idx}
+    is_drill = src["kind"] == "drill"
+    cur_kind = "choice" if is_drill else None
+    cur_title = None
+    if is_drill:
+        sections.append(dict(kind="choice", title="一、选择题（专项训练）", line=-1))
+        for idx, ln in enumerate(lines):
+            if re.match(r"^(考点|易错点)\s*\d+", ln["text"]):
+                sections.append(dict(kind="heading", title=ln["text"], line=idx))
+    q_starts = []  # {num, idx, section, heading}
+    last_num = 0
+    cur_heading = None
+    prev_was_heading = False
+    for idx, ln in enumerate(lines):
+        t = ln["text"]
+        if is_drill and re.match(r"^(考点|易错点|重难点)\s*\d+", t):
+            cur_heading = t.strip()
+            prev_was_heading = True
+            continue
+        if not prev_was_heading:
+            pass
+        prev_was_heading = False
+        sm = None if is_drill else SECTION_RE.match(t)
+        if sm:
+            kind_raw = sm.group(1)
+            if kind_raw in ("单选题", "选择题"):
+                cur_kind = "choice"
+            elif kind_raw == "填空题":
+                cur_kind = "fill"
+            else:
+                cur_kind = "subjective"
+            cur_title = t
+            sections.append(dict(kind=cur_kind, title=t, line=idx))
+            continue
+        if PART_RE.match(t):
+            continue
+        if cur_kind is None:
+            continue
+        qm = QSTART_RE.match(t)
+        if not qm and is_drill and re.match(r"^\d{1,2}\s+(阅读|读图|读下|【.{1,11}】)", t):
+            # 兼容 “10 阅读材料，完成下面小题。” 这类无标点题号
+            qm = re.match(r"^(\d{1,2})\s*(.*)$", t)
+        if qm:
+            n = int(qm.group(1))
+            if n == last_num + 1:
+                q_starts.append(dict(num=n, idx=idx, section=cur_kind, heading=cur_heading))
+                last_num = n
+
+    # 建立每个 section 的起止行范围（用于界定题目结束）
+    sec_bounds = []
+    for si, s in enumerate(sections):
+        start = s["line"] + 1
+        end = sections[si + 1]["line"] if si + 1 < len(sections) else len(lines)
+        sec_bounds.append((start, end))
+
+    def line_in_sec(idx, kind):
+        for s, (a, b) in zip(sections, sec_bounds):
+            if a <= idx < b and s["kind"] == kind:
+                return True
+        return False
+
+    questions = []
+    for qi, qs in enumerate(q_starts):
+        kind = qs["section"]
+        if kind == "subjective" and src["paperId"].startswith("unit"):
+            # 培优卷解答题结构混乱（存在跨页共享材料、子题续编），默认跳过，后续单独整理
+            continue
+        # 找下一题（同 section 或任何 section 中属于本卷的下一题起始）
+        nxt = None
+        for j in range(qi + 1, len(q_starts)):
+            nxt = q_starts[j]["idx"]
+            break
+        nxt = nxt if nxt is not None else len(lines)
+        qlines = lines[qs["idx"]:nxt]
+        # 若下一题在别的 section，需要在 section 结束处截断
+        sec_end = len(lines)
+        for s, (a, b) in zip(sections, sec_bounds):
+            if a <= qs["idx"] < b:
+                sec_end = b
+                break
+        qlines = [l for l in qlines if l["idx"] < sec_end] if False else qlines
+        # 截断到 sec_end
+        qlines = [l for l in qlines if lines.index(l) < sec_end] if False else qlines
+        # 直接用行索引截断
+        qlines = [lines[i] for i in range(qs["idx"], min(nxt, sec_end))]
+        qlines = [l for l in qlines if not re.match(r"^(考点|易错点)\s*\d+", l["text"])]
+        # 去掉题目起始的编号
+        first_text = re.sub(r"^\d{1,2}\s*[．.]\s*", "", qlines[0]["text"])
+        if qlines and qlines[0]["text"].strip().startswith(str(qs["num"])) and not re.match(r"^\d{1,2}\s*[．.]", qlines[0]["text"]):
+            first_text = re.sub(r"^\d{1,2}\s*", "", qlines[0]["text"])
+        raw_parts = [first_text] + [l["text"] for l in qlines[1:]]
+        raw = join_lines(raw_parts)
+        marks = split_markers(raw)
+        answer_raw = marks.get("答案", "")
+        expl_parts = []
+        for k in ("详解", "解析", "分析", "点睛", "点评"):
+            if k in marks:
+                expl_parts.append(marks[k])
+        explanation = "\n".join(p for p in expl_parts if p).strip()
+        # 去掉【答案】后仍混在题干中的内容
+        body = raw
+        m0 = MARKER_RE.search(raw)
+        if m0:
+            body = raw[:m0.start()].strip()
+        # 清洗题干
+        body = re.sub(r"（本题\s*\d+\s*分）", "", body).strip()
+        body = re.sub(r"【探究发现】|【研究性学习】|【教材变式】|【聚焦[^】]*】", "", body).strip()
+
+        q = dict(
+            paperId=src["paperId"], number=qs["num"], section=kind, heading=qs.get("heading"),
+            pageStart=qlines[0]["page"], pageEnd=qlines[-1]["page"],
+            yStart=qlines[0]["y0"], yEnd=qlines[-1]["y1"],
+            answerRaw=answer_raw, explanation=explanation,
+            marks={k: v for k, v in marks.items() if k != "答案"},
+        )
+        if kind == "choice":
+            stem, options = parse_options(body)
+            # 解析版材料题的小问常内嵌 A/B/C/D 选项，若题干含 (1) 则判定为材料题
+            if options is not None and re.search(r"[（(]1[)）]", stem):
+                options = None
+            if options is None:
+                build_subjective(q, body, answer_raw, explanation)
+            else:
+                q.update(type="choice", stem=clean_spaces(stem), options=[clean_spaces(o) for o in options])
+                est = re.findall(r"[A-D]", answer_raw.upper())
+                q["answer"] = est[0] if est else ""
+        elif kind == "fill":
+            build_subjective(q, body, answer_raw, explanation)
+        else:
+            build_subjective(q, body, answer_raw, explanation)
+        questions.append(q)
+
+    # 配图：先按题目正文所在页与 y 范围聚类，再把落在题前的材料图归给下一题
+    def ikey(im):
+        return (im["page"], tuple(round(v) for v in im["bbox"]))
+
+    for q in questions:
+        p0, p1 = q["pageStart"], q["pageEnd"]
+        imgs = []
+        for pno in range(p0, p1 + 1):
+            ymin = q["yStart"] - 24 if pno == p0 else 0
+            ymax = q["yEnd"] + 14 if pno == p1 else 1e9
+            for info in page_imgs.get(pno, []):
+                x0, y0, x1, y1 = info["bbox"]
+                cy = (y0 + y1) / 2
+                if ymin <= cy <= ymax:
+                    imgs.append(info)
+        q["_imgs"] = imgs
+    used = {ikey(im) for q in questions for im in q["_imgs"]}
+    for pno, infos in page_imgs.items():
+        on_page = [q for q in questions if q["pageStart"] == pno]
+        cont = [q for q in questions if q["pageStart"] < pno <= q["pageEnd"]]
+        for info in infos:
+            k = ikey(info)
+            if k in used:
+                continue
+            cy = (info["bbox"][1] + info["bbox"][3]) / 2
+            target = None
+            if cont:
+                target = cont[0]
+            else:
+                nxt = [q for q in on_page if q["yStart"] >= cy - 6]
+                if nxt:
+                    target = min(nxt, key=lambda q: q["yStart"])
+                elif on_page:
+                    target = max(on_page, key=lambda q: q["yStart"])
+            if target is not None:
+                target["_imgs"].append(info)
+                used.add(k)
+    for q in questions:
+        q["_imgs"].sort(key=lambda im: (im["page"], round(im["bbox"][1]), round(im["bbox"][0])))
+
+    q_media_dir = os.path.join(MEDIA_DIR, src["paperId"])
+    os.makedirs(q_media_dir, exist_ok=True)
+
+    for q in questions:
+        dedup = []
+        seen = set()
+        for im in q["_imgs"]:
+            k = ikey(im)
+            if k in seen:
+                continue
+            seen.add(k)
+            dedup.append(im)
+        q["images"] = []
+        q["optionImages"] = {}
+        used_opt = set()
+        # 选项为纯图片：四个空选项对应 4 张图（按从上到下、从左到右）
+        if q["type"] == "choice" and dedup and all(t.strip() == "" for t in q["options"]):
+            if len(dedup) == 4:
+                for key, im in zip("ABCD", dedup):
+                    fn = render_image(doc, im["page"], im["bbox"],
+                                      os.path.join(q_media_dir, f"q{q['number']:02d}-{key}"))
+                    q["optionImages"][key] = os.path.relpath(fn, os.path.join(ROOT, "app", "public"))
+                    used_opt.add(ikey(im))
+        for im in dedup:
+            if ikey(im) in used_opt:
+                continue
+            fn = render_image(doc, im["page"], im["bbox"],
+                              os.path.join(q_media_dir, f"q{q['number']:02d}-{len(q['images'])+1}"))
+            q["images"].append(os.path.relpath(fn, os.path.join(ROOT, "app", "public")))
+        q.pop("_imgs", None)
+    return questions, lines, sections
+
+
+ANS_PAIR_RE = re.compile(r"(?<!\d)(\d{1,2})\s*[．.]\s*([A-D])(?![A-Za-z])")
+
+
+def infer_choice_answer(text):
+    for pat in (r"故选\s*([A-D])", r"故\s*([A-D])\s*正确", r"答案\s*(?:为|是|选)?\s*([A-D])",
+                r"([A-D])\s*(?:项)?正确"):
+        m = re.search(pat, text)
+        if m:
+            return m.group(1)
+    return ""
+
+
+def distribute_grouped(questions):
+    """解析版中同一材料的多道选择题常合并给出答案：如【答案】5．C 6．A 7．C。
+    这里按题号重建答案与解析映射并回填到各题。"""
+    maxn = max([q["number"] for q in questions] or [0])
+    ans_map = {}
+    for q in questions:
+        for num_s, letter in ANS_PAIR_RE.findall(q.get("answerRaw", "")):
+            num = int(num_s)
+            if 1 <= num <= maxn:
+                ans_map.setdefault(num, letter)
+    corpus = "\n".join(q.get("explanation", "") for q in questions if q.get("explanation"))
+    marks = []
+    expect = 1
+    for m in re.finditer(r"(?<!\d)(\d{1,2})\s*[．.]\s*", corpus):
+        num = int(m.group(1))
+        if expect <= num <= maxn:
+            marks.append((m.start(), m.end(), num))
+            expect = num + 1
+    seg = {}
+    for i, (st, en, num) in enumerate(marks):
+        end = marks[i + 1][0] if i + 1 < len(marks) else len(corpus)
+        seg[num] = corpus[en:end].strip()
+    for q in questions:
+        n = q["number"]
+        if q["type"] == "choice":
+            if n in ans_map:
+                q["answer"] = ans_map[n]
+            elif not q.get("answer") and n in seg:
+                a = infer_choice_answer(seg[n])
+                if a:
+                    q["answer"] = a
+        if n in seg and len(seg[n]) > 8:
+            q["explanation"] = seg[n]
+        elif not q.get("explanation") and n in seg:
+            q["explanation"] = seg[n]
+
+
+def main():
+    only = None
+    if "--only" in sys.argv:
+        only = sys.argv[sys.argv.index("--only") + 1]
+    sources = build_sources()
+    all_q = []
+    for src in sources:
+        if only and src["paperId"] != only:
+            continue
+        qs, lines, sections = parse_paper(src, only)
+        distribute_grouped(qs)
+        bad = [q["number"] for q in qs if q["type"].startswith("choice_bad")]
+        noch = [q["number"] for q in qs if q["type"] == "choice" and not q["answer"]]
+        print(f"{src['paperId']:10s} {len(qs):3d} 题  bad_opts={bad}  no_answer={noch}  sections={[s['title'] for s in sections]}")
+        for q in qs:
+            q["_src"] = src
+        all_q.extend(qs)
+    with open(OUT, "w") as f:
+        json.dump(all_q, f, ensure_ascii=False, indent=1)
+    print("total", len(all_q), "->", OUT)
+
+
+if __name__ == "__main__":
+    main()

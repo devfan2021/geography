@@ -1,5 +1,14 @@
 # 大文件资料，不纳入仓库
 resource/
 site/resource
+# Python 缓存
+__pycache__/
+*.pyc
+# 工具临时目录
+.trae-html-share-packages/
+# 本地部署配置（含服务器地址与密码，禁止提交）
+.deploy.env
+.deploy.env.*
+!.deploy.env.example
 # 系统文件
 .DS_Store

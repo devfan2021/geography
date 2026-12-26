@@ -1,0 +1,1570 @@
+{
+ "papers": [
+  {
+   "id": "unit1",
+   "kind": "unit",
+   "unit": 1,
+   "title": "第一单元 · 屹立东方的伟大中国 达标卷",
+   "subtitle": "建议 45 分钟 · 共 15 题",
+   "minutes": 45,
+   "fullScore": 60,
+   "sections": [
+    {
+     "title": "一、选择题",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "unit1-q01",
+       "score": 2
+      },
+      {
+       "id": "unit1-q02",
+       "score": 2
+      },
+      {
+       "id": "unit1-q03",
+       "score": 2
+      },
+      {
+       "id": "unit1-q04",
+       "score": 2
+      },
+      {
+       "id": "unit1-q05",
+       "score": 2
+      },
+      {
+       "id": "unit1-q06",
+       "score": 2
+      },
+      {
+       "id": "unit1-q07",
+       "score": 2
+      },
+      {
+       "id": "unit1-q08",
+       "score": 2
+      },
+      {
+       "id": "unit1-q09",
+       "score": 2
+      },
+      {
+       "id": "unit1-q10",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "二、非选择题",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "unit1-q11",
+       "score": 2
+      },
+      {
+       "id": "unit1-q12",
+       "score": 2
+      },
+      {
+       "id": "unit1-q13",
+       "score": 32
+      },
+      {
+       "id": "unit1-q14",
+       "score": 2
+      },
+      {
+       "id": "unit1-q15",
+       "score": 2
+      }
+     ]
+    }
+   ],
+   "sourceName": "2026-2027上海七年级地理上学期期末复习培优卷",
+   "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第一单元 屹立东方的伟大中国【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
+  },
+  {
+   "id": "unit2",
+   "kind": "unit",
+   "unit": 2,
+   "title": "第二单元 · 独特多彩的自然环境 达标卷",
+   "subtitle": "建议 110 分钟 · 共 44 题",
+   "minutes": 110,
+   "fullScore": 88,
+   "sections": [
+    {
+     "title": "一、选择题",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "unit2-q01",
+       "score": 2
+      },
+      {
+       "id": "unit2-q02",
+       "score": 2
+      },
+      {
+       "id": "unit2-q03",
+       "score": 2
+      },
+      {
+       "id": "unit2-q04",
+       "score": 2
+      },
+      {
+       "id": "unit2-q05",
+       "score": 2
+      },
+      {
+       "id": "unit2-q06",
+       "score": 2
+      },
+      {
+       "id": "unit2-q07",
+       "score": 2
+      },
+      {
+       "id": "unit2-q08",
+       "score": 2
+      },
+      {
+       "id": "unit2-q09",
+       "score": 2
+      },
+      {
+       "id": "unit2-q10",
+       "score": 2
+      },
+      {
+       "id": "unit2-q11",
+       "score": 2
+      },
+      {
+       "id": "unit2-q12",
+       "score": 2
+      },
+      {
+       "id": "unit2-q13",
+       "score": 2
+      },
+      {
+       "id": "unit2-q14",
+       "score": 2
+      },
+      {
+       "id": "unit2-q15",
+       "score": 2
+      },
+      {
+       "id": "unit2-q16",
+       "score": 2
+      },
+      {
+       "id": "unit2-q17",
+       "score": 2
+      },
+      {
+       "id": "unit2-q18",
+       "score": 2
+      },
+      {
+       "id": "unit2-q19",
+       "score": 2
+      },
+      {
+       "id": "unit2-q20",
+       "score": 2
+      },
+      {
+       "id": "unit2-q21",
+       "score": 2
+      },
+      {
+       "id": "unit2-q22",
+       "score": 2
+      },
+      {
+       "id": "unit2-q23",
+       "score": 2
+      },
+      {
+       "id": "unit2-q24",
+       "score": 2
+      },
+      {
+       "id": "unit2-q25",
+       "score": 2
+      },
+      {
+       "id": "unit2-q26",
+       "score": 2
+      },
+      {
+       "id": "unit2-q27",
+       "score": 2
+      },
+      {
+       "id": "unit2-q28",
+       "score": 2
+      },
+      {
+       "id": "unit2-q29",
+       "score": 2
+      },
+      {
+       "id": "unit2-q30",
+       "score": 2
+      },
+      {
+       "id": "unit2-q31",
+       "score": 2
+      },
+      {
+       "id": "unit2-q32",
+       "score": 2
+      },
+      {
+       "id": "unit2-q33",
+       "score": 2
+      },
+      {
+       "id": "unit2-q34",
+       "score": 2
+      },
+      {
+       "id": "unit2-q35",
+       "score": 2
+      },
+      {
+       "id": "unit2-q36",
+       "score": 2
+      },
+      {
+       "id": "unit2-q37",
+       "score": 2
+      },
+      {
+       "id": "unit2-q38",
+       "score": 2
+      },
+      {
+       "id": "unit2-q39",
+       "score": 2
+      },
+      {
+       "id": "unit2-q40",
+       "score": 2
+      },
+      {
+       "id": "unit2-q41",
+       "score": 2
+      },
+      {
+       "id": "unit2-q42",
+       "score": 2
+      },
+      {
+       "id": "unit2-q43",
+       "score": 2
+      },
+      {
+       "id": "unit2-q44",
+       "score": 2
+      }
+     ]
+    }
+   ],
+   "sourceName": "2026-2027上海七年级地理上学期期末复习培优卷",
+   "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
+  },
+  {
+   "id": "unit3",
+   "kind": "unit",
+   "unit": 3,
+   "title": "第三单元 · 丰富多样的自然资源 达标卷",
+   "subtitle": "建议 90 分钟 · 共 35 题",
+   "minutes": 90,
+   "fullScore": 70,
+   "sections": [
+    {
+     "title": "一、选择题",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "unit3-q01",
+       "score": 2
+      },
+      {
+       "id": "unit3-q02",
+       "score": 2
+      },
+      {
+       "id": "unit3-q03",
+       "score": 2
+      },
+      {
+       "id": "unit3-q04",
+       "score": 2
+      },
+      {
+       "id": "unit3-q05",
+       "score": 2
+      },
+      {
+       "id": "unit3-q06",
+       "score": 2
+      },
+      {
+       "id": "unit3-q07",
+       "score": 2
+      },
+      {
+       "id": "unit3-q08",
+       "score": 2
+      },
+      {
+       "id": "unit3-q09",
+       "score": 2
+      },
+      {
+       "id": "unit3-q10",
+       "score": 2
+      },
+      {
+       "id": "unit3-q11",
+       "score": 2
+      },
+      {
+       "id": "unit3-q12",
+       "score": 2
+      },
+      {
+       "id": "unit3-q13",
+       "score": 2
+      },
+      {
+       "id": "unit3-q14",
+       "score": 2
+      },
+      {
+       "id": "unit3-q15",
+       "score": 2
+      },
+      {
+       "id": "unit3-q16",
+       "score": 2
+      },
+      {
+       "id": "unit3-q17",
+       "score": 2
+      },
+      {
+       "id": "unit3-q19",
+       "score": 2
+      },
+      {
+       "id": "unit3-q20",
+       "score": 2
+      },
+      {
+       "id": "unit3-q21",
+       "score": 2
+      },
+      {
+       "id": "unit3-q22",
+       "score": 2
+      },
+      {
+       "id": "unit3-q23",
+       "score": 2
+      },
+      {
+       "id": "unit3-q24",
+       "score": 2
+      },
+      {
+       "id": "unit3-q25",
+       "score": 2
+      },
+      {
+       "id": "unit3-q26",
+       "score": 2
+      },
+      {
+       "id": "unit3-q27",
+       "score": 2
+      },
+      {
+       "id": "unit3-q28",
+       "score": 2
+      },
+      {
+       "id": "unit3-q29",
+       "score": 2
+      },
+      {
+       "id": "unit3-q30",
+       "score": 2
+      },
+      {
+       "id": "unit3-q31",
+       "score": 2
+      },
+      {
+       "id": "unit3-q32",
+       "score": 2
+      },
+      {
+       "id": "unit3-q33",
+       "score": 2
+      },
+      {
+       "id": "unit3-q34",
+       "score": 2
+      },
+      {
+       "id": "unit3-q35",
+       "score": 2
+      },
+      {
+       "id": "unit3-q36",
+       "score": 2
+      }
+     ]
+    }
+   ],
+   "sourceName": "2026-2027上海七年级地理上学期期末复习培优卷",
+   "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第三单元 丰富多样的自然资源【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
+  },
+  {
+   "id": "unit4",
+   "kind": "unit",
+   "unit": 4,
+   "title": "第四单元 · 蓬勃发展的国民经济 达标卷",
+   "subtitle": "建议 70 分钟 · 共 27 题",
+   "minutes": 70,
+   "fullScore": 54,
+   "sections": [
+    {
+     "title": "一、选择题",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "unit4-q01",
+       "score": 2
+      },
+      {
+       "id": "unit4-q02",
+       "score": 2
+      },
+      {
+       "id": "unit4-q03",
+       "score": 2
+      },
+      {
+       "id": "unit4-q04",
+       "score": 2
+      },
+      {
+       "id": "unit4-q05",
+       "score": 2
+      },
+      {
+       "id": "unit4-q06",
+       "score": 2
+      },
+      {
+       "id": "unit4-q07",
+       "score": 2
+      },
+      {
+       "id": "unit4-q08",
+       "score": 2
+      },
+      {
+       "id": "unit4-q09",
+       "score": 2
+      },
+      {
+       "id": "unit4-q10",
+       "score": 2
+      },
+      {
+       "id": "unit4-q11",
+       "score": 2
+      },
+      {
+       "id": "unit4-q12",
+       "score": 2
+      },
+      {
+       "id": "unit4-q13",
+       "score": 2
+      },
+      {
+       "id": "unit4-q14",
+       "score": 2
+      },
+      {
+       "id": "unit4-q15",
+       "score": 2
+      },
+      {
+       "id": "unit4-q16",
+       "score": 2
+      },
+      {
+       "id": "unit4-q17",
+       "score": 2
+      },
+      {
+       "id": "unit4-q18",
+       "score": 2
+      },
+      {
+       "id": "unit4-q19",
+       "score": 2
+      },
+      {
+       "id": "unit4-q20",
+       "score": 2
+      },
+      {
+       "id": "unit4-q21",
+       "score": 2
+      },
+      {
+       "id": "unit4-q22",
+       "score": 2
+      },
+      {
+       "id": "unit4-q23",
+       "score": 2
+      },
+      {
+       "id": "unit4-q25",
+       "score": 2
+      },
+      {
+       "id": "unit4-q26",
+       "score": 2
+      },
+      {
+       "id": "unit4-q27",
+       "score": 2
+      },
+      {
+       "id": "unit4-q28",
+       "score": 2
+      }
+     ]
+    }
+   ],
+   "sourceName": "2026-2027上海七年级地理上学期期末复习培优卷",
+   "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
+  },
+  {
+   "id": "unit5",
+   "kind": "unit",
+   "unit": 5,
+   "title": "第五单元 · 复杂多样的环境问题与自然灾害 达标卷",
+   "subtitle": "建议 45 分钟 · 共 18 题",
+   "minutes": 45,
+   "fullScore": 36,
+   "sections": [
+    {
+     "title": "一、选择题",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "unit5-q01",
+       "score": 2
+      },
+      {
+       "id": "unit5-q02",
+       "score": 2
+      },
+      {
+       "id": "unit5-q03",
+       "score": 2
+      },
+      {
+       "id": "unit5-q04",
+       "score": 2
+      },
+      {
+       "id": "unit5-q05",
+       "score": 2
+      },
+      {
+       "id": "unit5-q06",
+       "score": 2
+      },
+      {
+       "id": "unit5-q07",
+       "score": 2
+      },
+      {
+       "id": "unit5-q08",
+       "score": 2
+      },
+      {
+       "id": "unit5-q09",
+       "score": 2
+      },
+      {
+       "id": "unit5-q10",
+       "score": 2
+      },
+      {
+       "id": "unit5-q11",
+       "score": 2
+      },
+      {
+       "id": "unit5-q12",
+       "score": 2
+      },
+      {
+       "id": "unit5-q13",
+       "score": 2
+      },
+      {
+       "id": "unit5-q14",
+       "score": 2
+      },
+      {
+       "id": "unit5-q15",
+       "score": 2
+      },
+      {
+       "id": "unit5-q16",
+       "score": 2
+      },
+      {
+       "id": "unit5-q17",
+       "score": 2
+      },
+      {
+       "id": "unit5-q18",
+       "score": 2
+      }
+     ]
+    }
+   ],
+   "sourceName": "2026-2027上海七年级地理上学期期末复习培优卷",
+   "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第五单元 复杂多样的环境问题与自然灾害【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
+  },
+  {
+   "id": "final2425",
+   "kind": "final",
+   "unit": null,
+   "title": "2024-2025 学年七年级地理期末测试卷",
+   "subtitle": "60 分钟 / 100 分",
+   "minutes": 60,
+   "fullScore": 100,
+   "sections": [
+    {
+     "title": "第Ⅰ卷 选择题",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "unit3-q01",
+       "score": 2
+      },
+      {
+       "id": "unit3-q02",
+       "score": 2
+      },
+      {
+       "id": "unit3-q03",
+       "score": 2
+      },
+      {
+       "id": "unit3-q04",
+       "score": 2
+      },
+      {
+       "id": "unit3-q05",
+       "score": 2
+      },
+      {
+       "id": "unit3-q06",
+       "score": 2
+      },
+      {
+       "id": "unit3-q07",
+       "score": 2
+      },
+      {
+       "id": "unit3-q08",
+       "score": 2
+      },
+      {
+       "id": "unit3-q09",
+       "score": 2
+      },
+      {
+       "id": "unit3-q10",
+       "score": 2
+      },
+      {
+       "id": "unit3-q11",
+       "score": 2
+      },
+      {
+       "id": "unit3-q12",
+       "score": 2
+      },
+      {
+       "id": "unit3-q13",
+       "score": 2
+      },
+      {
+       "id": "unit3-q14",
+       "score": 2
+      },
+      {
+       "id": "unit3-q15",
+       "score": 2
+      },
+      {
+       "id": "unit3-q16",
+       "score": 2
+      },
+      {
+       "id": "unit3-q17",
+       "score": 2
+      },
+      {
+       "id": "final2425-q18",
+       "score": 2
+      },
+      {
+       "id": "unit3-q19",
+       "score": 2
+      },
+      {
+       "id": "unit3-q20",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "第Ⅱ卷 综合题",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "final2425-q21",
+       "score": 14
+      },
+      {
+       "id": "final2425-q22",
+       "score": 12
+      },
+      {
+       "id": "final2425-q23",
+       "score": 14
+      },
+      {
+       "id": "final2425-q24",
+       "score": 10
+      },
+      {
+       "id": "final2425-q25",
+       "score": 10
+      }
+     ]
+    }
+   ],
+   "sourceName": "2024-2025学年度初中地理七年级上学期期末测试卷",
+   "pdf": "7A期末地理复习/2024-2025学年度初中地理七年级上学期期末测试卷（解析版）.pdf"
+  },
+  {
+   "id": "mock2526",
+   "kind": "mock",
+   "unit": null,
+   "title": "2025-2026 学年七年级地理期末模拟卷",
+   "subtitle": "60 分钟 / 100 分",
+   "minutes": 60,
+   "fullScore": 100,
+   "sections": [
+    {
+     "title": "第Ⅰ卷 选择题",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "mock2526-q01",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q02",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q03",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q04",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q05",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q06",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q07",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q08",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q09",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q10",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q11",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q12",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q13",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q14",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q15",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q16",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q17",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q18",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q19",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q20",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q21",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q22",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q23",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q24",
+       "score": 2
+      },
+      {
+       "id": "mock2526-q25",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "第Ⅱ卷 综合题",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "mock2526-q26",
+       "score": 12
+      },
+      {
+       "id": "mock2526-q27",
+       "score": 14
+      },
+      {
+       "id": "mock2526-q28",
+       "score": 12
+      },
+      {
+       "id": "mock2526-q29",
+       "score": 12
+      }
+     ]
+    }
+   ],
+   "sourceName": "2025-2026学年7A地理期末模拟题·达标卷",
+   "pdf": "7A期末地理复习/2025-2026学年7A地理期末模拟题/七年级地理期末模拟卷·达标卷（全解全析）（中华中图版）.pdf"
+  },
+  {
+   "id": "drill01",
+   "kind": "drill",
+   "unit": null,
+   "title": "考题猜想 01 · 常考点巩固",
+   "subtitle": "专项突破 · 共 28 题",
+   "minutes": 40,
+   "fullScore": 98,
+   "sections": [
+    {
+     "title": "考点01 我国优越的地理位置",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill01-q01",
+       "score": 2
+      },
+      {
+       "id": "drill01-q02",
+       "score": 2
+      },
+      {
+       "id": "drill01-q03",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "考点02 中国的海洋国土",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill01-q04",
+       "score": 2
+      },
+      {
+       "id": "drill01-q05",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "考点03 中国34 个省级行政区域名称、行政中心、简称",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill01-q06",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "考点04 我国的人口问题、我国的人口国策",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill01-q07",
+       "score": 2
+      },
+      {
+       "id": "drill01-q08",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "考点05 璀璨的民族文化",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill01-q09",
+       "score": 2
+      },
+      {
+       "id": "drill01-q10",
+       "score": 2
+      },
+      {
+       "id": "drill01-q11",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "考点06 我国的河湖",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill01-q12",
+       "score": 2
+      },
+      {
+       "id": "drill01-q13",
+       "score": 2
+      },
+      {
+       "id": "drill01-q14",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "考点07 我国的土地资源",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill01-q15",
+       "score": 2
+      },
+      {
+       "id": "drill01-q16",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "考点08 我国海洋资源的开发保护",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill01-q17",
+       "score": 2
+      },
+      {
+       "id": "drill01-q18",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "考点09 我国的工业",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill01-q19",
+       "score": 2
+      },
+      {
+       "id": "drill01-q20",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "考点10 我国的自然灾害",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill01-q21",
+       "score": 2
+      },
+      {
+       "id": "drill01-q22",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "考点11 我国的气候",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill01-q23",
+       "score": 10
+      }
+     ]
+    },
+    {
+     "title": "考点12 我国水资源",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill01-q24",
+       "score": 6
+      }
+     ]
+    },
+    {
+     "title": "考点13 我国的农业",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill01-q25",
+       "score": 8
+      }
+     ]
+    },
+    {
+     "title": "考点14 我国的主要山脉、我国的5 种气候类型及其分布、我国的重要铁路干线、我国四大工",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill01-q26",
+       "score": 12
+      }
+     ]
+    },
+    {
+     "title": "考点15 我国的环境问题及其治理",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill01-q27",
+       "score": 10
+      }
+     ]
+    },
+    {
+     "title": "考点16 我国主要地形区",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill01-q28",
+       "score": 8
+      }
+     ]
+    }
+   ],
+   "sourceName": "7A地理模拟卷易错题·考题猜想",
+   "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想01 常考点巩固（16大考点+28题训练）（解析版）.pdf"
+  },
+  {
+   "id": "drill02",
+   "kind": "drill",
+   "unit": null,
+   "title": "考题猜想 02 · 重难点攻关",
+   "subtitle": "专项突破 · 共 32 题",
+   "minutes": 50,
+   "fullScore": 80,
+   "sections": [
+    {
+     "title": "重难点01 我国的战略位置",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill02-q01",
+       "score": 2
+      },
+      {
+       "id": "drill02-q02",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "重难点02 34 个省级行政区简称及行政中心",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill02-q03",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "重难点03 利用统计图正确描述我国人口数量变化趋势图",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill02-q04",
+       "score": 2
+      },
+      {
+       "id": "drill02-q05",
+       "score": 2
+      },
+      {
+       "id": "drill02-q06",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "重难点04 不同民族文化特征",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill02-q07",
+       "score": 2
+      },
+      {
+       "id": "drill02-q08",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "重难点05 判断和解析地形图，提升空间想象力和地理分析能力",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill02-q09",
+       "score": 8
+      }
+     ]
+    },
+    {
+     "title": "重难点06 运用气温、降水等值线和气候直方图，判断气候类型，描述气候特点",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill02-q10",
+       "score": 2
+      },
+      {
+       "id": "drill02-q11",
+       "score": 2
+      },
+      {
+       "id": "drill02-q12",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "重难点07 简要分析影响气候的因素",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill02-q13",
+       "score": 8
+      }
+     ]
+    },
+    {
+     "title": "重难点08 河流与地理环境之间的关系",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill02-q14",
+       "score": 2
+      },
+      {
+       "id": "drill02-q15",
+       "score": 2
+      },
+      {
+       "id": "drill02-q16",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "重难点09 我国水资源时空分布影响因素",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill02-q17",
+       "score": 2
+      },
+      {
+       "id": "drill02-q18",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "重难点10 描述不同土地资源类型的空间分布特征",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill02-q19",
+       "score": 2
+      },
+      {
+       "id": "drill02-q20",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "重难点11 我国主要矿产资源的地区分布特征",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill02-q21",
+       "score": 6
+      }
+     ]
+    },
+    {
+     "title": "重难点12 我国海洋资源的分布特征",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill02-q22",
+       "score": 2
+      },
+      {
+       "id": "unit3-q33",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "重难点13 我国农业生产活动的分布特征及区域差异",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill02-q24",
+       "score": 2
+      },
+      {
+       "id": "drill02-q25",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "重难点14 我国工业分布特征及与资源分布的关系",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill02-q26",
+       "score": 2
+      },
+      {
+       "id": "drill02-q27",
+       "score": 2
+      },
+      {
+       "id": "drill02-q28",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "重难点15 我国主要交通运输线的分布特点",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill02-q29",
+       "score": 2
+      },
+      {
+       "id": "drill02-q30",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "重难点16 结合案例，具体分析某种环境问题的成因，并提出针对性措施",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill02-q31",
+       "score": 2
+      },
+      {
+       "id": "drill02-q32",
+       "score": 2
+      }
+     ]
+    }
+   ],
+   "sourceName": "7A地理模拟卷易错题·考题猜想",
+   "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
+  },
+  {
+   "id": "drill03",
+   "kind": "drill",
+   "unit": null,
+   "title": "考题猜想 03 · 易错点梳理",
+   "subtitle": "专项突破 · 共 25 题",
+   "minutes": 40,
+   "fullScore": 84,
+   "sections": [
+    {
+     "title": "易错点01 我国的四至点地理位置",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill03-q01",
+       "score": 2
+      },
+      {
+       "id": "drill03-q02",
+       "score": 2
+      },
+      {
+       "id": "drill03-q03",
+       "score": 2
+      },
+      {
+       "id": "drill03-q04",
+       "score": 2
+      },
+      {
+       "id": "drill03-q05",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "易错点02 我国领海与邻海的区别",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill03-q06",
+       "score": 12
+      }
+     ]
+    },
+    {
+     "title": "易错点03 34 个省级行政区的简称及行政中心",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill03-q07",
+       "score": 2
+      },
+      {
+       "id": "drill03-q08",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "易错点04 民族文化特点",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill03-q09",
+       "score": 6
+      }
+     ]
+    },
+    {
+     "title": "易错点05 重要的地理界线",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill03-q10",
+       "score": 4
+      }
+     ]
+    },
+    {
+     "title": "易错点06 气候类型分布及特点描述",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill03-q11",
+       "score": 6
+      }
+     ]
+    },
+    {
+     "title": "易错点07 河流水文特征描述",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill03-q12",
+       "score": 6
+      }
+     ]
+    },
+    {
+     "title": "易错点08 自然资源分布特征",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill03-q13",
+       "score": 6
+      }
+     ]
+    },
+    {
+     "title": "易错点09 农业生产区域差异",
+     "kind": "subjective",
+     "questions": [
+      {
+       "id": "drill03-q14",
+       "score": 8
+      }
+     ]
+    },
+    {
+     "title": "易错点10 工业发展与环境的关系",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill03-q15",
+       "score": 2
+      },
+      {
+       "id": "drill03-q16",
+       "score": 2
+      },
+      {
+       "id": "drill03-q17",
+       "score": 2
+      },
+      {
+       "id": "drill03-q18",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "易错点11 交通运输方式的选择",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill03-q19",
+       "score": 2
+      },
+      {
+       "id": "drill03-q20",
+       "score": 2
+      },
+      {
+       "id": "drill03-q21",
+       "score": 2
+      },
+      {
+       "id": "drill03-q22",
+       "score": 2
+      },
+      {
+       "id": "drill03-q23",
+       "score": 2
+      }
+     ]
+    },
+    {
+     "title": "易错点13 自然灾害的地区差异",
+     "kind": "objective",
+     "questions": [
+      {
+       "id": "drill03-q24",
+       "score": 2
+      },
+      {
+       "id": "drill03-q25",
+       "score": 2
+      }
+     ]
+    }
+   ],
+   "sourceName": "7A地理模拟卷易错题·考题猜想",
+   "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想03 易错点梳理（13大易错点+25题训练）（解析版）.pdf"
+  }
+ ]
+}
