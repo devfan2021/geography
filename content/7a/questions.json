@@ -752,9 +752,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国年降水量的空间分布规律是（ ）",
-   "images": [
-    "media/7a/unit2/q04-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -781,8 +779,8 @@
     "page": 1,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 2,
-   "ability": "应用"
+   "difficulty": 1,
+   "ability": "识记"
   },
   {
    "id": "unit2-q05",
@@ -797,7 +795,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国地势的总体特征是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q05-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -824,8 +824,8 @@
     "page": 2,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit2-q06",
@@ -840,7 +840,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "位于地势第一级阶梯的地形区是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q06-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -867,8 +869,8 @@
     "page": 2,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit2-q07",
@@ -883,7 +885,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "与地势阶梯交界处密切关联的丰富的自然资源为（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q07-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -910,8 +914,8 @@
     "page": 2,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit2-q08",
@@ -1242,7 +1246,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "以下关于长江的描述，正确的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q15-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -1270,7 +1276,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit2-q16",
@@ -1504,10 +1510,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "“地势低平、河网密布、鱼米之乡之称”的平原是（ ）",
-   "images": [
-    "media/7a/unit2/q21-1.jpg",
-    "media/7a/unit2/q21-2.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -1534,8 +1537,8 @@
     "page": 6,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 2,
-   "ability": "应用"
+   "difficulty": 1,
+   "ability": "识记"
   },
   {
    "id": "unit2-q22",
@@ -1550,7 +1553,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "据盛行风向，可推断此时为（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q22-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -1577,8 +1582,8 @@
     "page": 7,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit2-q23",
@@ -1596,7 +1601,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "当图示盛行风势力不稳定，会导致我国（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q23-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -1639,7 +1646,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "关于我国地形的说法，不正确的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q24-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -1667,7 +1676,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit2-q25",
@@ -1682,7 +1691,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "关于如何实现山区社会、经济和生态可持续发展的叙述，错误的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q25-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -1710,7 +1721,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit2-q26",
@@ -1773,8 +1784,7 @@
    "type": "choice",
    "stem": "如图为“黄河干流泥沙沿途的变化示意图”。读图，2023 年12 月18 日晚，甘肃积石山县发生6.2 级地震，地震区A 位于黄河的（ ）",
    "images": [
-    "media/7a/unit2/q27-1.jpg",
-    "media/7a/unit2/q27-2.jpg"
+    "media/7a/unit2/q27-1.jpg"
    ],
    "options": [
     {
@@ -1818,7 +1828,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "图中关于罗布泊所在地的描述，错误的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q28-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -1864,7 +1876,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "博斯腾湖的湖面面积季节变化大，主要影响因素是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q29-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -1892,7 +1906,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit2-q30",
@@ -1956,7 +1970,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "关于图中我国各河流的叙述，正确的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q31-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -2048,7 +2064,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "白鹤滩水电站的修建工程难度大，其原因是（ ）①滑坡、泥石流等自然灾害频发 ②地形崎岖，交通不便③位于季风区，台风活动频发 ④降水极少，多风沙天气",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q33-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -2076,7 +2094,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit2-q34",
@@ -2139,9 +2157,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "相较于秋冬季节多样化的穿衣风格，我国夏季穿衣风格更趋一致，最主要的原因是（ ）",
-   "images": [
-    "media/7a/unit2/q35-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -2169,7 +2185,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "应用"
+   "ability": "理解"
   },
   {
    "id": "unit2-q36",
@@ -2187,7 +2203,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "下面关于我国外流区的描述，正确的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q36-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -2215,7 +2233,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit2-q37",
@@ -2232,7 +2250,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "下面关于我国内流河的描述，错误的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q37-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -2260,7 +2280,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit2-q38",
@@ -2324,7 +2344,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "长江被誉为“水能宝库”，其水能资源主要分布在上游地区，原因是上游（ ）①流经温带季风气候区，夏季多雨，河流水量大②有众多支流汇入，河流流量大③地区地势起伏大，河流落差大，水流湍急④人口、城市多，经济发达",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q39-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -2352,7 +2374,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit2-q40",
@@ -2414,7 +2436,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "各大菜系与其所在省级行政区域对应正确的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q41-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -2442,7 +2466,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit2-q42",
@@ -2459,7 +2483,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "八大菜系所在省级行政区域都位于（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q42-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -2486,8 +2512,8 @@
     "page": 14,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit2-q43",
@@ -2551,7 +2577,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "以河流①为例，我国河流径流量的变化特点是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit2/q44-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -2578,8 +2606,8 @@
     "page": 15,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第二单元 独特多彩的自然环境【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit3-q01",
@@ -3441,9 +3469,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "为解决我国水、土资源配置存在的问题，下列叙述中正确的是（ ）",
-   "images": [
-    "media/7a/unit3/q21-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -3471,7 +3497,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第三单元 丰富多样的自然资源【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "应用"
+   "ability": "理解"
   },
   {
    "id": "unit3-q22",
@@ -3486,7 +3512,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "“南水北调”工程的修建主要是为了解决（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit3/q22-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -3513,8 +3541,8 @@
     "page": 7,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第三单元 丰富多样的自然资源【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit3-q23",
@@ -3574,7 +3602,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国各地选择在冬季兴修水利，主要是因为该季节（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit3/q24-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -3601,8 +3631,8 @@
     "page": 8,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第三单元 丰富多样的自然资源【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit3-q25",
@@ -3617,7 +3647,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国修建引汉济渭等跨流域调水工程的主要原因是我国水资源（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit3/q25-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -3645,7 +3677,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第三单元 丰富多样的自然资源【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit3-q26",
@@ -3841,7 +3873,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "上图反映出我国自然资源的基本国情是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit3/q30-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -4022,8 +4056,7 @@
    "type": "choice",
    "stem": "环球帆船赛①至③赛段途经的大洲依次是（ ）",
    "images": [
-    "media/7a/unit3/q34-1.jpg",
-    "media/7a/unit3/q34-2.jpg"
+    "media/7a/unit3/q34-1.jpg"
    ],
    "options": [
     {
@@ -4068,7 +4101,9 @@
    "scope": "other",
    "type": "choice",
    "stem": "环球帆船赛⑦至⑧赛段需经过的交通要道是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit3/q35-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -4095,8 +4130,8 @@
     "page": 12,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第三单元 丰富多样的自然资源【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit3-q36",
@@ -4111,7 +4146,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "海洋为人类提供了舟楫之便，开发和保护海洋的正确方式是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit3/q36-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -4139,7 +4176,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第三单元 丰富多样的自然资源【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit4-q01",
@@ -4202,7 +4239,10 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国土地资源分布不均，结合地形和气候因素综合考虑，耕地主要分布在（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q02-1.jpg",
+    "media/7a/unit4/q02-2.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -4230,7 +4270,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit4-q03",
@@ -4246,7 +4286,8 @@
    "type": "choice",
    "stem": "下列不属于我国三大林区的是（ ）",
    "images": [
-    "media/7a/unit4/q03-1.jpg"
+    "media/7a/unit4/q03-1.jpg",
+    "media/7a/unit4/q03-2.jpg"
    ],
    "options": [
     {
@@ -4292,7 +4333,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "据图文信息推测两天文观测基地的共同点是（ ）①海拔高，障碍物少②靠近城市，夜晚灯光亮③气候干旱，降水少④污染少，大气透明度高",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q04-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -4335,7 +4378,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "与文特峰观测站相比，冷湖天文观测站的突出优势是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q05-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -4362,8 +4407,8 @@
     "page": 2,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit4-q06",
@@ -4425,7 +4470,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "关于我国工业分布特点说法，正确的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q07-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -4453,7 +4500,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit4-q08",
@@ -4470,7 +4517,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "甲、乙工业基地产业发展的不利条件是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q08-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -4498,7 +4547,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit4-q09",
@@ -4515,7 +4564,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "丙、丁工业基地产业发展的有利条件不包括（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q09-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -4543,7 +4594,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit4-q10",
@@ -4652,7 +4703,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "下列叙述正确的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q12-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -4680,7 +4733,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit4-q13",
@@ -4785,9 +4838,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "中国目前正向多个国家和国际组织提供疫苗援助。从中国将疫苗送到非洲国家使用的最佳运输方式是（ ）",
-   "images": [
-    "media/7a/unit4/q15-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -4815,7 +4866,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "应用"
+   "ability": "理解"
   },
   {
    "id": "unit4-q16",
@@ -4832,7 +4883,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "从上海运输 2 万吨钢材到北京，应选择（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q16-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -4859,8 +4912,8 @@
     "page": 7,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit4-q17",
@@ -4877,7 +4930,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "图中铁路线名称（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q17-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -4922,9 +4977,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "运量最大的运输方式是（ ）",
-   "images": [
-    "media/7a/unit4/q18-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -4951,8 +5004,8 @@
     "page": 7,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 2,
-   "ability": "应用"
+   "difficulty": 1,
+   "ability": "识记"
   },
   {
    "id": "unit4-q19",
@@ -4970,7 +5023,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "从海口到徐闻县，滚装船在运输过程中需要穿过（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q19-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -4997,8 +5052,8 @@
     "page": 8,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit4-q20",
@@ -5014,7 +5069,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "夏秋季节，滚装船在运输过程中最可能遭受到的自然灾害是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q20-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -5041,8 +5098,8 @@
     "page": 8,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit4-q21",
@@ -5102,7 +5159,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "小明一家从上海出发一路向西感受到（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q22-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -5129,8 +5188,8 @@
     "page": 9,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit4-q23",
@@ -5148,7 +5207,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "读图可知，318 国道西段沿途最可能欣赏到（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q23-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -5174,6 +5235,57 @@
     "number": 23,
     "page": 9,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
+   },
+   "difficulty": 2,
+   "ability": "应用"
+  },
+  {
+   "id": "unit4-q24",
+   "paperId": "unit4",
+   "number": 24,
+   "unit": "u2",
+   "topicId": "u2-1",
+   "topicIds": [
+    "u2-1"
+   ],
+   "misconceptionIds": [],
+   "scope": "7a",
+   "type": "choice",
+   "stem": "沿景观大道我国地势的大致特点是（ ）",
+   "images": [
+    "media/7a/unit4/q24-1.jpg"
+   ],
+   "options": [
+    {
+     "key": "A",
+     "text": ""
+    },
+    {
+     "key": "B",
+     "text": ""
+    },
+    {
+     "key": "C",
+     "text": ""
+    },
+    {
+     "key": "D",
+     "text": ""
+    }
+   ],
+   "answer": "D",
+   "explanation": "我国地势特点是西高东低，呈三级阶梯状分布。这种地势从青藏高原向东延伸，逐渐降低，形成了三个阶梯。读图可知，318 国道沿途自西向东经过的主要地形区是青藏高原，四川盆地，长江中下游平原。青藏高原在第一阶梯，四川盆地在第二阶梯，长江中下游平原在第三阶梯，只有 D 图符合题意，ABC 都不符合题意。故选 D。",
+   "source": {
+    "paperId": "unit4",
+    "number": 24,
+    "page": 9,
+    "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
+   },
+   "optionImages": {
+    "A": "media/7a/unit4/q24-A.jpg",
+    "B": "media/7a/unit4/q24-B.jpg",
+    "C": "media/7a/unit4/q24-C.jpg",
+    "D": "media/7a/unit4/q24-D.jpg"
    },
    "difficulty": 2,
    "ability": "应用"
@@ -5285,7 +5397,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "关于银西高铁开通后的影响，下列说法中正确的是（ ）①缩短银西两地间的空间距离②促进晋陕宁地区旅游业的发展③提高了宁夏资源的外运能力④增进民族团结，加快沿线地区经济发展",
-   "images": [],
+   "images": [
+    "media/7a/unit4/q27-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -5313,7 +5427,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第四单元 蓬勃发展的国民经济【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit4-q28",
@@ -5331,8 +5445,7 @@
    "type": "choice",
    "stem": "关于银西高铁，下列说法正确的是（ ）",
    "images": [
-    "media/7a/unit4/q28-1.jpg",
-    "media/7a/unit4/q28-2.jpg"
+    "media/7a/unit4/q28-1.jpg"
    ],
    "options": [
     {
@@ -5424,7 +5537,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "比亚迪公司的新能源汽车在我国大城市得到广泛推广，可以缓解城市的（ ）①房价高涨②能源紧张③空气污染④城市内涝",
-   "images": [],
+   "images": [
+    "media/7a/unit5/q02-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -5452,7 +5567,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第五单元 复杂多样的环境问题与自然灾害【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit5-q03",
@@ -5517,7 +5632,10 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国北方地区沙尘暴多发的原因有（ ）①植被破坏，地表裸露②春季多大风天气③气候干燥，降水较少④人口稠密",
-   "images": [],
+   "images": [
+    "media/7a/unit5/q04-1.jpg",
+    "media/7a/unit5/q04-2.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -5562,7 +5680,10 @@
    "scope": "7a",
    "type": "choice",
    "stem": "为减少沙尘天气发生，人们应该（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit5/q05-1.jpg",
+    "media/7a/unit5/q05-2.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -5589,8 +5710,8 @@
     "page": 2,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第五单元 复杂多样的环境问题与自然灾害【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit5-q06",
@@ -5744,7 +5865,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "②、③两条河流（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit5/q09-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -5771,8 +5894,8 @@
     "page": 4,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第五单元 复杂多样的环境问题与自然灾害【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit5-q10",
@@ -5789,7 +5912,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "影响“麦有一险”的气象灾害是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit5/q10-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -5817,7 +5942,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第五单元 复杂多样的环境问题与自然灾害【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit5-q11",
@@ -6011,7 +6136,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "此次海底火山喷发时，澳大利亚东海岸海滩上的游客自我保护措施比较得当的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit5/q15-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -6039,7 +6166,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第五单元 复杂多样的环境问题与自然灾害【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit5-q16",
@@ -6147,10 +6274,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "关于 A 处的叙述，不正确的是（ ）",
-   "images": [
-    "media/7a/unit5/q18-1.jpg",
-    "media/7a/unit5/q18-2.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -6178,7 +6302,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第五单元 复杂多样的环境问题与自然灾害【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "应用"
+   "ability": "理解"
   },
   {
    "id": "final2425-q18",
@@ -6669,7 +6793,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "目前，低空经济最适合的应用场景是（ ）①无人机+医疗 ②飞行器+通勤 ③低空+航拍 ④高空+物流",
-   "images": [],
+   "images": [
+    "media/7a/mock2526/q04-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -6697,7 +6823,7 @@
     "pdf": "7A期末地理复习/2025-2026学年7A地理期末模拟题/七年级地理期末模拟卷·达标卷（全解全析）（中华中图版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "mock2526-q05",
@@ -6714,7 +6840,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "低空经济发展对区域发展的意义主要是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/mock2526/q05-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -6742,7 +6870,7 @@
     "pdf": "7A期末地理复习/2025-2026学年7A地理期末模拟题/七年级地理期末模拟卷·达标卷（全解全析）（中华中图版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "mock2526-q06",
@@ -6889,7 +7017,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "深圳港发展内陆港的意义有（ ）①为内陆货物提供便捷通关②增加新的对外出口港口③加强沿海与内地的合作④促进深圳旅游业的发展",
-   "images": [],
+   "images": [
+    "media/7a/mock2526/q09-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -6917,7 +7047,7 @@
     "pdf": "7A期末地理复习/2025-2026学年7A地理期末模拟题/七年级地理期末模拟卷·达标卷（全解全析）（中华中图版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "mock2526-q10",
@@ -7164,7 +7294,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国地理位置的优越性主要体现在（ ）",
-   "images": [],
+   "images": [
+    "media/7a/mock2526/q15-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -7191,8 +7323,8 @@
     "page": 6,
     "pdf": "7A期末地理复习/2025-2026学年7A地理期末模拟题/七年级地理期末模拟卷·达标卷（全解全析）（中华中图版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "mock2526-q16",
@@ -7209,7 +7341,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "图中天和核心舱过境轨迹穿过我国的省级行政区域有（ ）",
-   "images": [],
+   "images": [
+    "media/7a/mock2526/q16-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -7254,7 +7388,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "贴春联是我国的传统民俗，春联“苗寨黔山黄果树，酒香赤水”和“沃野龙江稻谷香，林海雪原”反映的省区行政中心分别是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/mock2526/q17-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -7282,7 +7418,7 @@
     "pdf": "7A期末地理复习/2025-2026学年7A地理期末模拟题/七年级地理期末模拟卷·达标卷（全解全析）（中华中图版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "mock2526-q18",
@@ -7522,7 +7658,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "从材料中可以得出（ ）",
-   "images": [],
+   "images": [
+    "media/7a/mock2526/q23-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -7565,7 +7703,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "图中表示我国人口分界线的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/mock2526/q24-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -7608,7 +7748,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "材料反映的问题对我国的不利影响是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/mock2526/q25-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -7810,8 +7952,7 @@
    "type": "comprehensive",
    "stem": "读图和资料，完成下列问题。材料一 黄河，在三江源奔涌，经九曲处激荡，于入海口高歌。一条母亲河，滋润沿岸土地、养育华夏儿女、浇灌黄河文化。材料二 黄河壶口位于黄河中游峡谷段，是世界上最大的黄色瀑布。2024 年4 月，多位网友拍到了壶口瀑布“清流飞瀑”的景观，令不少网友感叹“黄河水不再黄了”。",
    "images": [
-    "media/7a/mock2526/q29-1.jpg",
-    "media/7a/mock2526/q29-2.jpg"
+    "media/7a/mock2526/q29-1.jpg"
    ],
    "options": [],
    "answer": "（1）渤（2）地上河②③①（3）③",
@@ -7862,8 +8003,7 @@
    "stem": "下列关于我国地理位置的叙述，不正确的是（ ）",
    "images": [
     "media/7a/drill01/q01-1.jpg",
-    "media/7a/drill01/q01-2.jpg",
-    "media/7a/drill01/q01-3.jpg"
+    "media/7a/drill01/q01-2.jpg"
    ],
    "options": [
     {
@@ -7908,7 +8048,10 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国地理位置优越，体现在（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill01/q02-1.jpg",
+    "media/7a/drill01/q02-2.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -7935,8 +8078,8 @@
     "page": 1,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想01 常考点巩固（16大考点+28题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill01-q03",
@@ -7953,7 +8096,8 @@
    "type": "choice",
    "stem": "寒假时，来自广东的小爱同学在哈尔滨的雪地里尽情撒欢，这是她第一次玩雪，造成该现象产生的主要因素是（ ）",
    "images": [
-    "media/7a/drill01/q03-1.jpg"
+    "media/7a/drill01/q03-1.jpg",
+    "media/7a/drill01/q03-2.jpg"
    ],
    "options": [
     {
@@ -7997,7 +8141,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国发展“移动的海洋牧场”的有利条件是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill01/q04-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -8025,7 +8171,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想01 常考点巩固（16大考点+28题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill01-q05",
@@ -8129,7 +8275,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "此漫画反映了（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill01/q07-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -8156,8 +8304,8 @@
     "page": 3,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想01 常考点巩固（16大考点+28题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill01-q08",
@@ -8217,7 +8365,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "该公众号介绍当地最主要的少数民族是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill01/q09-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -8244,8 +8394,8 @@
     "page": 4,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想01 常考点巩固（16大考点+28题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill01-q10",
@@ -8260,7 +8410,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "下列选项中是该公众号推荐体验的当地少数民族文化特色的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill01/q10-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -8309,7 +8461,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "标志上使用了汉字和藏文，有利于（ ）①维护民族团结 ②对比两种文字的差异③传承民族文化 ④体现民族文字发展自由",
-   "images": [],
+   "images": [
+    "media/7a/drill01/q11-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -8337,7 +8491,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想01 常考点巩固（16大考点+28题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill01-q12",
@@ -8397,7 +8551,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "四条河流中，河水的主要补给形式与其他三条河流有明显差异的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill01/q13-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -8424,8 +8580,8 @@
     "page": 6,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想01 常考点巩固（16大考点+28题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill01-q14",
@@ -8440,7 +8596,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "下列有关长江各河段的治理措施，违背人地协调观的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill01/q14-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -8467,8 +8625,8 @@
     "page": 6,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想01 常考点巩固（16大考点+28题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill01-q15",
@@ -8529,7 +8687,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "图中太阳能资源最丰富的地区，土地类型以（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill01/q16-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -8749,7 +8909,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "从图中直接看出我国自然灾害的特点是（ ）①分布广 ②频繁发生 ③集中在夏秋季 ④种类多",
-   "images": [],
+   "images": [
+    "media/7a/drill01/q21-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -8793,7 +8955,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "自然灾害与频发地区对应正确的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill01/q22-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -8821,7 +8985,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想01 常考点巩固（16大考点+28题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill01-q23",
@@ -9235,7 +9399,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "图中天和核心舱运行轨迹穿过我国的省级行政区域包括（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q02-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -9279,8 +9445,7 @@
    "type": "choice",
    "stem": "李白在《峨眉山月歌》中写道“夜发清溪向三峡，思君不见下渝州”。结合我国省级行政区的简称，读图，推测“渝州”属于现在的（ ）",
    "images": [
-    "media/7a/drill02/q03-1.jpg",
-    "media/7a/drill02/q03-2.jpg"
+    "media/7a/drill02/q03-1.jpg"
    ],
    "options": [
     {
@@ -9324,7 +9489,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "2010-2022 年，我国人口总数减少的年份是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q04-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -9351,8 +9518,8 @@
     "page": 3,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill02-q05",
@@ -9367,7 +9534,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "近年来，我国人口自然增长率下降的主要原因有（ ）①人口政策调整②养老观念转变③生育观念转变④育儿成本增加",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q05-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -9395,7 +9564,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill02-q06",
@@ -9456,7 +9625,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "下列戏曲与所在省级行政区及行政中心对应错误的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q07-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -9484,7 +9655,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill02-q08",
@@ -9500,7 +9671,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "少数民族地方戏曲剧种具有鲜明的民族风格，下列戏曲与所在省区简称及少数民族对应正确的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q08-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -9528,7 +9701,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill02-q09",
@@ -9544,9 +9717,7 @@
    "type": "comprehensive",
    "stem": "探究名称：地理要素间的相互关系和影响探究资料：资料一 地势特点我国地势西高东低，大致分为三级阶梯。第一级阶梯平均海拔在4000 米以上，第二级阶梯海拔多在1000～2000 米，第三级阶梯海拔多在500 米以下。资料二 地形特点我国地形复杂多样，纵横分布的山脉构成了地形的骨架，高原、平原、盆地、丘陵镶嵌其中。在各种地形类型中，山地面积约占全国总面积的三分之一。通常把山地、丘陵连同比较崎岖的高原统称为山区，山区面积约占全国总面积的三分之二。资料三 阅读示意图我国地势三级阶梯及部分大型水电站分布示意图（图1）、我国沿36°N 附近地形剖面示意图（图2）。探究思考：",
    "images": [
-    "media/7a/drill02/q09-1.jpg",
-    "media/7a/drill02/q09-2.jpg",
-    "media/7a/drill02/q09-3.jpg"
+    "media/7a/drill02/q09-1.jpg"
    ],
    "options": [],
    "answer": "(1)第一级阶梯高原为主；第二级阶梯高原、盆地为主；第三级阶梯平原、丘陵为主。(2)对河流的影响：很多河流自西向东流入海洋；河流流经地势阶梯交界处，落差大，水流湍急，水能资源丰富。对降水的影响：有利于海洋湿润气流深入内地，形成丰沛降水。(3)主要分布在我国地势阶梯的交界处。(4)农业：我国地形复杂多样，有利于农、林、牧、渔等多种经营；山地多，平原少，耕地资源少，不利于种植业的发展等。采矿业：山区面积大，矿产资源丰富，有利于采矿业的发展等。交通运输业：山区面积大，地形崎岖，基础设施建设难度大，成本高，交通不便等。旅游业：地形复杂多样，旅游资源丰富，有利于旅游业的发展等。",
@@ -9600,7 +9771,10 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国年降水量（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q10-1.jpg",
+    "media/7a/drill02/q10-2.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -9627,8 +9801,8 @@
     "page": 7,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill02-q11",
@@ -9643,7 +9817,10 @@
    "scope": "7a",
    "type": "choice",
    "stem": "四地中（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q11-1.jpg",
+    "media/7a/drill02/q11-2.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -9670,8 +9847,8 @@
     "page": 7,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill02-q12",
@@ -9686,7 +9863,10 @@
    "scope": "7a",
    "type": "choice",
    "stem": "乙地为（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q12-1.jpg",
+    "media/7a/drill02/q12-2.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -9713,8 +9893,8 @@
     "page": 7,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill02-q13",
@@ -9731,8 +9911,7 @@
    "type": "comprehensive",
    "stem": "朱自清的《春》为我们描绘了蓬勃的春景。下图示意杏花开花日期，读图，完成下列问题。",
    "images": [
-    "media/7a/drill02/q13-1.jpg",
-    "media/7a/drill02/q13-2.jpg"
+    "media/7a/drill02/q13-1.jpg"
    ],
    "options": [],
    "answer": "(1)太平东南(2)秦岭亚热带季风气候(3)华北平原夏季(4)A地形地势",
@@ -9786,7 +9965,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "该河流的汛期出现在（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q14-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -9813,8 +9994,8 @@
     "page": 9,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill02-q15",
@@ -9830,7 +10011,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "该河流的水源主要来自（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q15-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -9857,8 +10040,8 @@
     "page": 9,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill02-q16",
@@ -9920,7 +10103,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "“引汉济渭”主体工程施工难度大的主要原因是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q17-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -9948,7 +10133,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill02-q18",
@@ -10009,7 +10194,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国粮食主产区（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q19-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -10036,8 +10223,8 @@
     "page": 11,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill02-q20",
@@ -10053,7 +10240,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "丁产区中，珠江三角洲耕地优势度低的主要原因是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q20-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -10081,7 +10270,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill02-q21",
@@ -10237,7 +10426,10 @@
    "scope": "7a",
    "type": "choice",
    "stem": "宋代文学家欧阳修《小满》诗句中“最爱垄头麦，迎风笑落红”，描述的地区是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q25-1.jpg",
+    "media/7a/drill02/q25-2.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -10265,7 +10457,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill02-q26",
@@ -10461,7 +10653,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "川藏铁路林芝到拉萨段沿途（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q30-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -10488,8 +10682,8 @@
     "page": 17,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill02-q31",
@@ -10549,7 +10743,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "光伏发电停车棚的推广使用有利于（ ）①减轻大气污染程度②促进新能源汽车推广③节约非可再生能源④降低停车场建设费用",
-   "images": [],
+   "images": [
+    "media/7a/drill02/q32-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -10577,7 +10773,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想02 重难点攻关（16大考点+32题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill03-q01",
@@ -10642,7 +10838,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "东方第一哨日出时，西陲第一哨的士兵正在深夜巡逻，说明我国（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill03/q02-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -10670,7 +10868,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想03 易错点梳理（13大易错点+25题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill03-q03",
@@ -10688,7 +10886,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "南海第一哨最靠近（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill03/q03-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -10715,8 +10915,8 @@
     "page": 2,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想03 易错点梳理（13大易错点+25题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill03-q04",
@@ -10733,7 +10933,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "西陲第一哨所在省区的行政中心是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill03/q04-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -10760,8 +10962,8 @@
     "page": 2,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想03 易错点梳理（13大易错点+25题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill03-q05",
@@ -10778,7 +10980,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国是一个边海防大国体现在（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill03/q05-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -10805,8 +11009,8 @@
     "page": 2,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想03 易错点梳理（13大易错点+25题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill03-q06",
@@ -10826,8 +11030,7 @@
    "stem": "阅读图文材料，完成下列问题。祖国版图在我心中图1 示意中国的地理位置，图2 示意中国地图容易绘错和绘漏的地方。增强国家版图意识是每位公民必备的素养，某中学开展了“祖国版图在我心中”主题学习。【知晓位置】",
    "images": [
     "media/7a/drill03/q06-1.jpg",
-    "media/7a/drill03/q06-2.jpg",
-    "media/7a/drill03/q06-3.jpg"
+    "media/7a/drill03/q06-2.jpg"
    ],
    "options": [],
    "answer": "(1)东北温太平(2)纬度位置：我国大部分领土位于北温带，小部分在热带，没有寒带。这种纬度位置使得我国气候类型多样，大部分地区四季分明。(3)渤海东海(4)俄罗斯日本菲律宾(5)纬度影响：我国地域辽阔，南北跨纬度广。北方地区纬度较高，冬季太阳高度角小，获得的太阳光热少，气温低；南方地区纬度较低，冬季太阳高度角大，获得的太阳光热多，气温相对较高。(6)台湾岛钓鱼岛海南岛",
@@ -10895,7 +11098,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "成语“秦晋之好”“得陇望蜀”“黔驴技穷”中的“秦、晋、陇、蜀、黔”对应得省区的全称，排序正确的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill03/q07-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -10923,7 +11128,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想03 易错点梳理（13大易错点+25题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill03-q08",
@@ -10940,7 +11145,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "下列诗词和对联中涉及到的省区与图中的位置对应正确的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill03/q08-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -11139,8 +11346,7 @@
    "stem": "课题名称：中国河流的区域差异课题资料：资料1：东西部河流差异2023 年6 月24 日水利部发布汛情通报，6 月20 日以来，我国东南部出现强降雨过程，长江、珠江等外流河发生超警洪水。此外，受高温融雪影响，位于我国西北部的内流河尼雅河和克孜河发生超警洪水。资料2：南北方河流差异宋代史学家宋祁提到：“南方之人，谓水皆曰江，北方之人，谓水皆为河”。从地理学的角度来看，不同的气候、地形等环境要素是河流水文特征产生差异的主要原因。资料3：中国的内流区与外流区示意图，汾河和汉江相关示意图。课题思考：",
    "images": [
     "media/7a/drill03/q12-1.jpg",
-    "media/7a/drill03/q12-2.jpg",
-    "media/7a/drill03/q12-3.jpg"
+    "media/7a/drill03/q12-2.jpg"
    ],
    "options": [],
    "answer": "(1)(2)夏季，气温高，高山冰雪融水多。(3)大小无小短大",
@@ -11192,7 +11398,8 @@
    "type": "comprehensive",
    "stem": "读下面图文材料，回答问题。材料一：中国的自然资源种类多、总量大，一向有“地大物博”之说。材料二：中国土地利用类型示意图。",
    "images": [
-    "media/7a/drill03/q13-1.jpg"
+    "media/7a/drill03/q13-1.jpg",
+    "media/7a/drill03/q13-2.jpg"
    ],
    "options": [],
    "answer": "(1)B(2)丰富不足(3)旱地水田林地草地④③①②③",
@@ -11346,9 +11553,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "为了保护和节约自然资源，中学生应该做到（ ）①实行垃圾分类回收②尽量不购买一次性消费品③少吃少喝以节约资源④直接参与生产建设",
-   "images": [
-    "media/7a/drill03/q16-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -11376,7 +11581,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想03 易错点梳理（13大易错点+25题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "应用"
+   "ability": "理解"
   },
   {
    "id": "drill03-q17",
@@ -11394,7 +11599,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "中国生产汽车零部件的主要城市多位于（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill03/q17-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -11421,8 +11628,8 @@
     "page": 15,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想03 易错点梳理（13大易错点+25题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill03-q18",
@@ -11441,7 +11648,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "能为长三角、珠三角汽车产业群所在区域提供能源的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill03/q18-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -11468,8 +11677,8 @@
     "page": 15,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想03 易错点梳理（13大易错点+25题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill03-q19",
@@ -11531,9 +11740,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "秋天是吃螃蟹的季节，为把江苏大闸蟹第一时间送达石家庄消费者手中，应该选择运输速度快且能送货上门的交通运输方式，首选运输方式组合为（ ）",
-   "images": [
-    "media/7a/drill03/q20-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -11561,7 +11768,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想03 易错点梳理（13大易错点+25题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "应用"
+   "ability": "理解"
   },
   {
    "id": "drill03-q21",
@@ -11578,7 +11785,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "“海绵城市”试点城市集中分布在（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill03/q21-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -11605,8 +11814,8 @@
     "page": 17,
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想03 易错点梳理（13大易错点+25题训练）（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "drill03-q22",
@@ -11623,7 +11832,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "试点城市积极建设“海绵城市”，最主要的自然原因是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/drill03/q22-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -11651,7 +11862,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想03 易错点梳理（13大易错点+25题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill03-q23",
@@ -11668,7 +11879,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "“海绵城市”的建设将利于缓解当地（ ）①用地紧张 ②雨季内涝 ③交通压力 ④旱涝灾害频繁",
-   "images": [],
+   "images": [
+    "media/7a/drill03/q23-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -11696,7 +11909,7 @@
     "pdf": "7A期末地理复习/7A地理模拟卷易错题/考题猜想03 易错点梳理（13大易错点+25题训练）（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "drill03-q24",

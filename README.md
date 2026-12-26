@@ -56,7 +56,7 @@ python3 scripts/build_resources.py   # 扫描 resource/7上 生成资料目录 r
 ## 内容规模（7 上）
 
 - 5 个单元 · 19 个考点（含精讲/口诀/陷阱/答题模板）· 13 个易错专题
-- 258 道去重题目（选择 228 / 填空 4 / 综合 26；其中 252 题属 7 上范围，6 道跨册拓展题保留在试卷中但不进入单元练习/统计）；123 题带配图
+- 259 道去重题目（选择 229 / 填空 4 / 综合 26；其中 253 题属 7 上范围，6 道跨册拓展题保留在试卷中但不进入单元练习/统计）；175 题带配图（含 3 题纯图片选项）
 - 10 套试卷：`unit1`–`unit5` 单元达标卷（培优）、`final2425` 期末卷（25 题 / 100 分 / 60 min）、`mock2526` 模拟卷（29 题 / 100 分 / 60 min）、`drill01`–`drill03` 考题猜想
 - 81 张闪卡（由旧版静态站迁移，保留 `legacyKey` 以兼容旧进度）
 - 43 份 PDF 资料索引（`content/7a/resources.json`）
@@ -81,7 +81,7 @@ python3 scripts/build_resources.py   # 扫描 resource/7上 生成资料目录 r
 │   └── 7a/
 │       ├── units.json        # 单元与考点精讲内容
 │       ├── misconceptions.json
-│       ├── questions.json    # 258 题（题干/材料/答案/解析/图片/难度/能力/易错点/来源）
+│       ├── questions.json    # 259 题（题干/材料/答案/解析/图片/难度/能力/易错点/来源）
 │       ├── papers.json       # 10 套试卷（分节与每题分值）
 │       ├── cards.json        # 81 张闪卡
 │       └── resources.json    # 资料目录

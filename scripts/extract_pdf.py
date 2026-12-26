@@ -46,6 +46,7 @@ SECTION_RE = re.compile(r"^[一二三四五六七八九十]+\s*、\s*(单选题|
 QSTART_RE = re.compile(r"^(\d{1,2})\s*[．.]\s*(.*)$")
 PART_RE = re.compile(r"^第\s*[ⅠⅡI]+\s*卷")
 MARKER_RE = re.compile(r"【(答案|详解|解析|分析|点睛|点评|知识点|素养|考查|命题意图|试题分析)】")
+LEAD_RE = re.compile(r"(?:完成|回答)(?:下面|下列)?(?:小)?题|完成下列各题|据此(?:完成|回答)|回答下列问题|完成下面小题")
 
 
 def build_sources():
@@ -208,7 +209,12 @@ def split_subparts(text):
 def image_area_filter(info):
     x0, y0, x1, y1 = info["bbox"]
     w, h = x1 - x0, y1 - y0
-    return w >= 45 and h >= 32
+    if w < 45 or h < 32:
+        return False
+    if h <= 46 and w / h >= 3.0:
+        # 页眉/页脚的 logo、宣传条幅
+        return False
+    return True
 
 
 def render_image(doc, page_no, bbox, out_base, zoom=2.0):
@@ -342,6 +348,30 @@ def parse_paper(src, only=None):
                 q_starts.append(dict(num=n, idx=idx, section=cur_kind, heading=cur_heading))
                 last_num = n
 
+    # 计算材料分组：一段“读图/阅读材料，完成下面小题”引导语后、到首个【答案】标记前的题目共享同一组料配图
+    start_idxs = {qs["idx"] for qs in q_starts}
+    q_groups = {}
+    cur_group = None
+    group_seq = 0
+    for idx, ln in enumerate(lines):
+        t = ln["text"].strip()
+        if idx in start_idxs:
+            if LEAD_RE.search(t):
+                group_seq += 1
+                cur_group = group_seq
+            if cur_group is not None:
+                q_groups[idx] = cur_group
+            continue
+        if re.match(r"^(考点|易错点|重难点)\s*\d+", t) or SECTION_RE.match(t):
+            cur_group = None
+            continue
+        if MARKER_RE.search(t):
+            cur_group = None
+            continue
+        if LEAD_RE.search(t):
+            group_seq += 1
+            cur_group = group_seq
+
     # 建立每个 section 的起止行范围（用于界定题目结束）
     sec_bounds = []
     for si, s in enumerate(sections):
@@ -358,9 +388,9 @@ def parse_paper(src, only=None):
     questions = []
     for qi, qs in enumerate(q_starts):
         kind = qs["section"]
-        if kind == "subjective" and src["paperId"].startswith("unit"):
-            # 培优卷解答题结构混乱（存在跨页共享材料、子题续编），默认跳过，后续单独整理
-            continue
+        skip = kind == "subjective" and src["paperId"].startswith("unit")
+        # 培优卷解答题结构混乱（存在跨页共享材料、子题续编），默认跳过；
+        # 仍参与配图归属计算，最后统一剔除，避免其配图被错误挂到前面的题目上
         # 找下一题（同 section 或任何 section 中属于本卷的下一题起始）
         nxt = None
         for j in range(qi + 1, len(q_starts)):
@@ -402,12 +432,54 @@ def parse_paper(src, only=None):
         body = re.sub(r"（本题\s*\d+\s*分）", "", body).strip()
         body = re.sub(r"【探究发现】|【研究性学习】|【教材变式】|【聚焦[^】]*】", "", body).strip()
 
+        # 题目正文（题干/材料/选项，不含解析）的行范围，用于配图归属
+        marker_pos = None
+        for li, l in enumerate(qlines):
+            if MARKER_RE.search(l["text"]):
+                marker_pos = li
+                break
+        body_lines = qlines[:marker_pos] if marker_pos is not None else qlines
+        body_ranges = {}
+        for l in body_lines:
+            pno = l["page"]
+            if pno not in body_ranges:
+                body_ranges[pno] = [l["y0"], l["y1"]]
+            else:
+                body_ranges[pno][0] = min(body_ranges[pno][0], l["y0"])
+                body_ranges[pno][1] = max(body_ranges[pno][1], l["y1"])
+        if marker_pos is not None:
+            ml = qlines[marker_pos]
+            if ml["page"] in body_ranges:
+                body_ranges[ml["page"]][1] = max(body_ranges[ml["page"]][1], ml["y0"] - 2)
+        # 跨页题目：中间/末页正文可能只有图片（选项图等）没有文本行，补齐该页正文范围
+        first_pg = qlines[0]["page"]
+        end_pg = qlines[marker_pos]["page"] if marker_pos is not None else qlines[-1]["page"]
+        if end_pg > first_pg and first_pg in body_ranges:
+            # 跨页题目的起始页：题干之后到页底都属于本题（含跨页前的配图）
+            body_ranges[first_pg][1] = 842
+        for pno in range(first_pg, end_pg + 1):
+            if pno == first_pg:
+                continue
+            if pno in body_ranges:
+                # 跨页题目的续页：页面顶部到正文/答案前都可能属于本题（含配图）
+                body_ranges[pno][0] = 0
+                continue
+            if marker_pos is not None and pno == end_pg:
+                body_ranges[pno] = [0, qlines[marker_pos]["y0"] - 2]
+            else:
+                body_ranges[pno] = [0, 842]
+
         q = dict(
             paperId=src["paperId"], number=qs["num"], section=kind, heading=qs.get("heading"),
             pageStart=qlines[0]["page"], pageEnd=qlines[-1]["page"],
             yStart=qlines[0]["y0"], yEnd=qlines[-1]["y1"],
             answerRaw=answer_raw, explanation=explanation,
             marks={k: v for k, v in marks.items() if k != "答案"},
+            group=q_groups.get(qs["idx"]),
+            _body_ranges=body_ranges,
+            _has_marker=marker_pos is not None,
+            _imgs=[],
+            _skip=skip,
         )
         if kind == "choice":
             stem, options = parse_options(body)
@@ -426,45 +498,88 @@ def parse_paper(src, only=None):
             build_subjective(q, body, answer_raw, explanation)
         questions.append(q)
 
-    # 配图：先按题目正文所在页与 y 范围聚类，再把落在题前的材料图归给下一题
+    # 无答案标记的题目若跨页（下一页顶部到下一题之间还有选项图/配图），把该段页顶计入本题正文
+    for i, q in enumerate(questions):
+        if q.get("_has_marker") or i + 1 >= len(questions):
+            continue
+        nq = questions[i + 1]
+        if nq["pageStart"] > q["pageEnd"]:
+            pg = nq["pageStart"]
+            ymax = nq["yStart"] - 6
+            if pg in q["_body_ranges"]:
+                q["_body_ranges"][pg][0] = 0
+                q["_body_ranges"][pg][1] = max(q["_body_ranges"][pg][1], ymax)
+            else:
+                q["_body_ranges"][pg] = [0, ymax]
+
+    # 配图：优先按题目正文范围内匹配；落在题前的材料图归给下方最近题目，并共享给同一材料组的题目
     def ikey(im):
         return (im["page"], tuple(round(v) for v in im["bbox"]))
 
-    for q in questions:
-        p0, p1 = q["pageStart"], q["pageEnd"]
-        imgs = []
-        for pno in range(p0, p1 + 1):
-            ymin = q["yStart"] - 24 if pno == p0 else 0
-            ymax = q["yEnd"] + 14 if pno == p1 else 1e9
-            for info in page_imgs.get(pno, []):
-                x0, y0, x1, y1 = info["bbox"]
-                cy = (y0 + y1) / 2
-                if ymin <= cy <= ymax:
-                    imgs.append(info)
-        q["_imgs"] = imgs
-    used = {ikey(im) for q in questions for im in q["_imgs"]}
     for pno, infos in page_imgs.items():
-        on_page = [q for q in questions if q["pageStart"] == pno]
-        cont = [q for q in questions if q["pageStart"] < pno <= q["pageEnd"]]
         for info in infos:
-            k = ikey(info)
-            if k in used:
-                continue
-            cy = (info["bbox"][1] + info["bbox"][3]) / 2
+            x0, y0, x1, y1 = info["bbox"]
+            cy = (y0 + y1) / 2
             target = None
-            if cont:
-                target = cont[0]
-            else:
-                nxt = [q for q in on_page if q["yStart"] >= cy - 6]
-                if nxt:
-                    target = min(nxt, key=lambda q: q["yStart"])
-                elif on_page:
-                    target = max(on_page, key=lambda q: q["yStart"])
+            best_dist = None
+            for q in questions:
+                rng = q["_body_ranges"].get(pno)
+                if not rng:
+                    continue
+                ymin = rng[0] - 26
+                ymax = rng[1] + 8
+                if ymin <= cy <= ymax:
+                    dist = abs(cy - (rng[0] + rng[1]) / 2)
+                    if best_dist is None or dist < best_dist:
+                        best_dist = dist
+                        target = q
             if target is not None:
+                # 落在题目正文范围内的图片（题目自身配图/选项图）只归本题
                 target["_imgs"].append(info)
-                used.add(k)
+                continue
+            after = [q for q in questions
+                     if (q["pageStart"] > pno)
+                     or (q["pageStart"] == pno and q["yStart"] >= cy - 6)]
+            if after:
+                target = min(after, key=lambda q: (q["pageStart"], q["yStart"]))
+            else:
+                before = [q for q in questions
+                          if (q["pageStart"] < pno)
+                          or (q["pageStart"] == pno and q["yStart"] < cy)]
+                if before:
+                    target = max(before, key=lambda q: (q["pageStart"], q["yStart"]))
+            if target is None:
+                continue
+            # 题前的共用图：同材料组共享；没有组标记时按同一答案块（直到首个带答案标记的题目）共享
+            if target.get("group") is not None:
+                for q in questions:
+                    if q.get("group") == target["group"]:
+                        q["_imgs"].append(info)
+            elif target["pageStart"] > pno or cy < target["yStart"] - 2:
+                started = False
+                for q in questions:
+                    if q is target:
+                        started = True
+                    if not started:
+                        continue
+                    q["_imgs"].append(info)
+                    if q.get("_has_marker"):
+                        break
+            else:
+                target["_imgs"].append(info)
     for q in questions:
+        ded = []
+        seen = set()
+        for im in q["_imgs"]:
+            k = ikey(im)
+            if k in seen:
+                continue
+            seen.add(k)
+            ded.append(im)
+        q["_imgs"] = ded
         q["_imgs"].sort(key=lambda im: (im["page"], round(im["bbox"][1]), round(im["bbox"][0])))
+
+    questions = [q for q in questions if not q.get("_skip")]
 
     q_media_dir = os.path.join(MEDIA_DIR, src["paperId"])
     os.makedirs(q_media_dir, exist_ok=True)
@@ -481,10 +596,12 @@ def parse_paper(src, only=None):
         q["images"] = []
         q["optionImages"] = {}
         used_opt = set()
-        # 选项为纯图片：四个空选项对应 4 张图（按从上到下、从左到右）
+        # 选项为纯图片：四个空选项对应 4 张图（如有材料共用图，取面积最小的 4 张为选项图）
         if q["type"] == "choice" and dedup and all(t.strip() == "" for t in q["options"]):
-            if len(dedup) == 4:
-                for key, im in zip("ABCD", dedup):
+            if len(dedup) >= 4:
+                opt_imgs = sorted(dedup, key=lambda im: (im["bbox"][2] - im["bbox"][0]) * (im["bbox"][3] - im["bbox"][1]))[:4]
+                opt_imgs.sort(key=lambda im: (im["page"], round(im["bbox"][1], 1), round(im["bbox"][0], 1)))
+                for key, im in zip("ABCD", opt_imgs):
                     fn = render_image(doc, im["page"], im["bbox"],
                                       os.path.join(q_media_dir, f"q{q['number']:02d}-{key}"))
                     q["optionImages"][key] = os.path.relpath(fn, os.path.join(ROOT, "app", "public"))

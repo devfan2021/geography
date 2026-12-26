@@ -444,9 +444,9 @@
    "kind": "unit",
    "unit": 4,
    "title": "第四单元 · 蓬勃发展的国民经济 达标卷",
-   "subtitle": "建议 70 分钟 · 共 27 题",
+   "subtitle": "建议 70 分钟 · 共 28 题",
    "minutes": 70,
-   "fullScore": 54,
+   "fullScore": 56,
    "sections": [
     {
      "title": "一、选择题",
@@ -542,6 +542,10 @@
       },
       {
        "id": "unit4-q23",
+       "score": 2
+      },
+      {
+       "id": "unit4-q24",
        "score": 2
       },
       {
