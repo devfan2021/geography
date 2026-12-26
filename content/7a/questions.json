@@ -3692,7 +3692,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "该漫画反映的问题是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit3/q26-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -3719,8 +3721,8 @@
     "page": 9,
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第三单元 丰富多样的自然资源【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
-   "difficulty": 1,
-   "ability": "识记"
+   "difficulty": 2,
+   "ability": "应用"
   },
   {
    "id": "unit3-q27",
@@ -3735,7 +3737,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "解决该问题的有效措施有（ ）①开发难以利用土地 ②跨流域调水 ③保护耕地 ④垃圾分类处理",
-   "images": [],
+   "images": [
+    "media/7a/unit3/q27-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -3763,7 +3767,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第三单元 丰富多样的自然资源【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "unit3-q28",
@@ -6184,7 +6188,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "如图沿箭头所示方向递变，符合我国自然环境要素变化规律的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit5/q16-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -6229,7 +6235,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "B 区干湿度和地表植被对应正确的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit5/q17-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -6274,7 +6282,9 @@
    "scope": "7a",
    "type": "choice",
    "stem": "关于 A 处的叙述，不正确的是（ ）",
-   "images": [],
+   "images": [
+    "media/7a/unit5/q18-1.jpg"
+   ],
    "options": [
     {
      "key": "A",
@@ -6302,7 +6312,7 @@
     "pdf": "2026-2027学年上海七年级地理上学期期末复习培优卷/第五单元 复杂多样的环境问题与自然灾害【2026-2027上海七年级地理上学期期末复习培优卷】（解析版）.pdf"
    },
    "difficulty": 2,
-   "ability": "理解"
+   "ability": "应用"
   },
   {
    "id": "final2425-q18",

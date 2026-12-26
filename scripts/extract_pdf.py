@@ -724,6 +724,38 @@ def distribute_grouped(questions):
             q["explanation"] = trim_explanation(q["explanation"])
 
 
+# 解析版中漏印配图的个别题组：从同目录的原卷版 PDF 中裁取对应图片补齐
+ORIGINAL_FIGURE_PATCHES = [
+    dict(paperId="unit3", file_glob="*第三单元*原卷版*.pdf", page=5,
+         bbox=(53, 358, 186, 434), numbers=[26, 27]),   # 漫画“鲸吞农田”
+    dict(paperId="unit5", file_glob="*第五单元*原卷版*.pdf", page=4,
+         bbox=(53, 98, 279, 318), numbers=[16, 17, 18]), # 沿箭头方向递变示意图
+]
+
+
+def supplement_missing_figures(questions, sources):
+    src_by_id = {s["paperId"]: s for s in sources}
+    for patch in ORIGINAL_FIGURE_PATCHES:
+        src = src_by_id.get(patch["paperId"])
+        if not src:
+            continue
+        hits = glob.glob(os.path.join(os.path.dirname(src["pdf"]), patch["file_glob"]))
+        if not hits:
+            continue
+        doc = pymupdf.open(hits[0])
+        for q in questions:
+            if q["paperId"] != patch["paperId"] or q["number"] not in patch["numbers"]:
+                continue
+            if q.get("images") or q.get("optionImages"):
+                continue
+            outdir = os.path.join(MEDIA_DIR, q["paperId"])
+            os.makedirs(outdir, exist_ok=True)
+            fn = render_image(doc, patch["page"], patch["bbox"],
+                              os.path.join(outdir, f"q{q['number']:02d}-1"))
+            q.setdefault("images", []).append(
+                os.path.relpath(fn, os.path.join(ROOT, "app", "public")))
+
+
 def main():
     only = None
     if "--only" in sys.argv:
@@ -744,6 +776,7 @@ def main():
         for q in qs:
             q["_src"] = src
         all_q.extend(qs)
+    supplement_missing_figures(all_q, sources)
     with open(out, "w") as f:
         json.dump(all_q, f, ensure_ascii=False, indent=1)
     print("total", len(all_q), "->", out)

@@ -105,4 +105,9 @@ opts=(-avP --exclude '.DS_Store' --exclude '__pycache__' --exclude '*.tmp')
 echo "==> 同步资料: $LOCAL_DIR/  →  $TARGET:$REMOTE_DIR/"
 rsync "${opts[@]}" -e "$rsync_ssh" "$LOCAL_DIR/" "$TARGET:$REMOTE_DIR/"
 
+if [ "${DRY_RUN:-0}" != "1" ]; then
+  echo "==> 修正云端资料权限（确保 nginx 可读）..."
+  ssh "${ssh_opts[@]}" "$TARGET" "chmod -R a+rX '$REMOTE_DIR'"
+fi
+
 echo "✅ 资源同步完成（已开启断点续传，重复执行只传输新增/变化的文件）"
