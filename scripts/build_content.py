@@ -226,6 +226,15 @@ def clean_qtext(s):
     return s
 
 
+def clean_stem(s, qtype):
+    s = clean_qtext(s)
+    if qtype == "choice":
+        # 段落中误并进的下一组材料引导语（正常只在材料题出现）
+        s = re.sub(r"(?:读图|读下图|阅读图文材料)?[，,]?\s*完成下面(?:小)?题[。.]?\s*", "", s)
+        s = re.sub(r"\s{2,}", " ", s).strip()
+    return s
+
+
 def main():
     raw = json.load(open(RAW))
     # 丢弃题目残缺（选项全空且没有选项图片）
@@ -282,7 +291,7 @@ def main():
             "misconceptionIds": link_misconceptions(q, primary),
             "scope": "other" if qid in SCOPE_OTHER else "7a",
             "type": q["type"],
-            "stem": clean_qtext(q["stem"]),
+            "stem": clean_stem(q["stem"], q["type"]),
             "images": q.get("images", []),
             "options": [{"key": k, "text": clean_qtext(t)} for k, t in zip("ABCD", q.get("options", []))] if q["type"] == "choice" else [],
             "answer": q.get("answer", ""),
