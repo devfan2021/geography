@@ -2599,8 +2599,7 @@
    "type": "choice",
    "stem": "下列水果中，主要产自亚热带的是（ ）",
    "images": [
-    "media/7a/unit3/q01-1.jpg",
-    "media/7a/unit3/q01-2.jpg"
+    "media/7a/unit3/q01-1.jpg"
    ],
    "options": [
     {
@@ -2646,9 +2645,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国工业和高新技术产业分布的共同特点是（ ）",
-   "images": [
-    "media/7a/unit3/q02-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -2691,9 +2688,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "中国航天事业迅速发展的关键因素是（ ）",
-   "images": [
-    "media/7a/unit3/q03-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -2738,9 +2733,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "每年 5 至 6 月是五通桥区枇杷成熟的季节，果农们要在当天将枇杷采摘下来运往成都市的各个水果市场，他们选择最为合理的交通运输方式是（ ）",
-   "images": [
-    "media/7a/unit3/q04-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -2783,9 +2776,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "位于地势第二级阶梯，内有丘陵分布，并且没有绿洲的盆地是（ ）",
-   "images": [
-    "media/7a/unit3/q05-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -2828,9 +2819,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "造成我国水旱灾害频繁的主要原因是（）",
-   "images": [
-    "media/7a/unit3/q06-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -2873,9 +2862,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "下列四条山脉中，属于我国地势第二、三级阶梯分界线的是（ ）",
-   "images": [
-    "media/7a/unit3/q07-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -2921,9 +2908,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "黄河的泥沙主要来自（ ）",
-   "images": [
-    "media/7a/unit3/q08-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -2966,9 +2951,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国的四个直辖市位于西部大开发范围内的是（）",
-   "images": [
-    "media/7a/unit3/q09-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -3011,9 +2994,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "“如果全中国人手拉手站在赤道上，能环绕地球赤道 40 多圈”这句话说明（ ）",
-   "images": [
-    "media/7a/unit3/q10-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -3059,8 +3040,7 @@
    "type": "choice",
    "stem": "如图为我国五个省级行政单位的轮廓图，读图回答下题（ ）",
    "images": [
-    "media/7a/unit3/q11-1.jpg",
-    "media/7a/unit3/q11-2.jpg"
+    "media/7a/unit3/q11-1.jpg"
    ],
    "options": [
     {
@@ -3104,9 +3084,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国四大盐场之一的布袋盐场位于（ ）",
-   "images": [
-    "media/7a/unit3/q12-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -3149,9 +3127,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "缓解水资源空间分布不均的最有效措施是（ ）",
-   "images": [
-    "media/7a/unit3/q13-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -3195,8 +3171,7 @@
    "type": "choice",
    "stem": "山脉是构成地形的“骨架”，并且有些成了其他地形区的分界线。读下图，判断正确的一项是（ ）",
    "images": [
-    "media/7a/unit3/q14-1.jpg",
-    "media/7a/unit3/q14-2.jpg"
+    "media/7a/unit3/q14-1.jpg"
    ],
    "options": [
     {
@@ -3290,9 +3265,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "秦岭-淮河一线作为我国重要地理界线，该线南北地理差异很大。下列地理界线中与该线大体一致的是（ ）①400 毫米年等降水量线②800 毫米年等降水量线③热带与亚热带的分界线④外流区和内流区的分界线⑤湿润区与半湿润区的分界线⑥1 月 0℃等温线",
-   "images": [
-    "media/7a/unit3/q16-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -3336,8 +3309,7 @@
    "type": "choice",
    "stem": "下图中，方框表示亚欧大陆，阴影部分表示中国，能够正确表示中国地理位置的是（ ）",
    "images": [
-    "media/7a/unit3/q17-1.jpg",
-    "media/7a/unit3/q17-2.jpg"
+    "media/7a/unit3/q17-1.jpg"
    ],
    "options": [
     {
@@ -3383,9 +3355,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "北京中关村高新技术开发实验区建立并飞速发展的基础是因为中关村地区是（）",
-   "images": [
-    "media/7a/unit3/q19-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -3430,9 +3400,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "反映一个国家综合国力的重要标志是（ ）",
-   "images": [
-    "media/7a/unit3/q20-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -3476,7 +3444,6 @@
    "type": "choice",
    "stem": "为解决我国水、土资源配置存在的问题，下列叙述中正确的是（ ）",
    "images": [
-    "media/7a/unit3/q21-1.jpg",
     "media/7a/unit3/q21-2.jpg"
    ],
    "options": [
@@ -3652,9 +3619,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国修建引汉济渭等跨流域调水工程的主要原因是我国水资源（ ）",
-   "images": [
-    "media/7a/unit3/q25-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -3740,9 +3705,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "解决该问题的有效措施有（ ）①开发难以利用土地 ②跨流域调水 ③保护耕地 ④垃圾分类处理",
-   "images": [
-    "media/7a/unit3/q27-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -3834,7 +3797,6 @@
    "type": "choice",
    "stem": "为了保护环境，下列对矿产资源的做法，符合“高效利用和超低排放”理念的是（ ）",
    "images": [
-    "media/7a/unit3/q29-1.jpg",
     "media/7a/unit3/q29-2.jpg"
    ],
    "options": [
@@ -3927,7 +3889,6 @@
    "type": "choice",
    "stem": "针对我国自然资源的基本国情，下列行为不可取的是（ ）",
    "images": [
-    "media/7a/unit3/q31-1.jpg",
     "media/7a/unit3/q31-2.jpg"
    ],
    "options": [
@@ -4019,9 +3980,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "保护渤海生态环境的可行性措施有（ ）①深化执法监管②健全预警监测③加大废水排放④加强保护修复",
-   "images": [
-    "media/7a/unit3/q33-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -4154,9 +4113,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "海洋为人类提供了舟楫之便，开发和保护海洋的正确方式是（ ）",
-   "images": [
-    "media/7a/unit3/q36-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -4291,7 +4248,6 @@
    "type": "choice",
    "stem": "下列不属于我国三大林区的是（ ）",
    "images": [
-    "media/7a/unit4/q03-1.jpg",
     "media/7a/unit4/q03-2.jpg"
    ],
    "options": [
@@ -4561,9 +4517,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "丙、丁工业基地产业发展的有利条件不包括（ ）",
-   "images": [
-    "media/7a/unit4/q09-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -4608,9 +4562,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国工业发展迅速，让世界感受了中国力量，见证了中国速度。下列地区中属于我国最大的综合性工业基地的是（ ）",
-   "images": [
-    "media/7a/unit4/q10-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -4702,9 +4654,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "下列叙述正确的是（ ）",
-   "images": [
-    "media/7a/unit4/q12-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -4749,9 +4699,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "下列关于我国高新技术产业的叙述，正确的是（ ）",
-   "images": [
-    "media/7a/unit4/q13-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -4794,9 +4742,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "汽车工业是国民经济的重要支柱产业，在国民经济和社会发展中起着至关重要的作用。新能源汽车产业是战略性新兴产业，近年来我国重点发展新能源汽车产业意义是（ ）①会消耗更多的石油资源②可解决交通拥堵的问题③促进高新技术产业发展④可减少二氧化碳的排放",
-   "images": [
-    "media/7a/unit4/q14-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -4842,7 +4788,6 @@
    "type": "choice",
    "stem": "中国目前正向多个国家和国际组织提供疫苗援助。从中国将疫苗送到非洲国家使用的最佳运输方式是（ ）",
    "images": [
-    "media/7a/unit4/q15-1.jpg",
     "media/7a/unit4/q15-2.jpg"
    ],
    "options": [
@@ -4934,9 +4879,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "图中铁路线名称（ ）",
-   "images": [
-    "media/7a/unit4/q17-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -4982,7 +4925,6 @@
    "type": "choice",
    "stem": "运量最大的运输方式是（ ）",
    "images": [
-    "media/7a/unit4/q18-1.jpg",
     "media/7a/unit4/q18-2.jpg"
    ],
    "options": [
@@ -5118,7 +5060,6 @@
    "type": "choice",
    "stem": "春节前后过海滚装运输压力大。其原因最不可能的是（ ）",
    "images": [
-    "media/7a/unit4/q21-1.jpg",
     "media/7a/unit4/q21-2.jpg"
    ],
    "options": [
@@ -5253,8 +5194,7 @@
    "type": "choice",
    "stem": "当空气氧浓度降低时，汽车会出现动力下降、油耗升高等现象，据图信息推测沿途耗油量最大的路段是（ ）",
    "images": [
-    "media/7a/unit4/q25-1.jpg",
-    "media/7a/unit4/q25-2.jpg"
+    "media/7a/unit4/q25-1.jpg"
    ],
    "options": [
     {
@@ -5486,9 +5426,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "比亚迪公司的新能源汽车在我国大城市得到广泛推广，可以缓解城市的（ ）①房价高涨②能源紧张③空气污染④城市内涝",
-   "images": [
-    "media/7a/unit5/q02-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -5626,9 +5564,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "为减少沙尘天气发生，人们应该（ ）",
-   "images": [
-    "media/7a/unit5/q05-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -5718,9 +5654,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "应对此次气象灾害，下列做法正确的是（ ）",
-   "images": [
-    "media/7a/unit5/q07-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -5857,9 +5791,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "影响“麦有一险”的气象灾害是（ ）",
-   "images": [
-    "media/7a/unit5/q10-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -5994,9 +5926,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "我国夏季旱涝灾害频发的主要原因是（ ）",
-   "images": [
-    "media/7a/unit5/q13-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",
@@ -6084,9 +6014,7 @@
    "scope": "7a",
    "type": "choice",
    "stem": "此次海底火山喷发时，澳大利亚东海岸海滩上的游客自我保护措施比较得当的是（ ）",
-   "images": [
-    "media/7a/unit5/q15-1.jpg"
-   ],
+   "images": [],
    "options": [
     {
      "key": "A",

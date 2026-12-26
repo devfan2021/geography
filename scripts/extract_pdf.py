@@ -270,10 +270,17 @@ def build_subjective(q, body, answer_raw, explanation):
 def parse_paper(src, only=None):
     doc = pymupdf.open(src["pdf"])
     lines = extract_lines(doc)
-    # 每页嵌入图片
+    # 每页嵌入图片（跳过解析版中整行宽度的【答案】/【详解】截图，它们不是题目配图）
     page_imgs = {}
     for pno, page in enumerate(doc, 1):
-        infos = [x for x in page.get_image_info(xrefs=True) if image_area_filter(x)]
+        infos = []
+        for x in page.get_image_info(xrefs=True):
+            if not image_area_filter(x):
+                continue
+            x0, _, x1, _ = x["bbox"]
+            if (x1 - x0) >= page.rect.width * 0.9:
+                continue
+            infos.append(x)
         # 去重（同页同位置）
         seen = set()
         uniq = []

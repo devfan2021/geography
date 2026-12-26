@@ -170,6 +170,7 @@ function prev() {
 }
 
 function finish() {
+  running.value = false
   done.value = true
   endedAt.value = Date.now()
   const durationSec = Math.round((endedAt.value - startedAt.value) / 1000)
