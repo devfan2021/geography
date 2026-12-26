@@ -112,7 +112,7 @@ function resetAll() {
         <div class="mt-16" style="border-top:1px dashed var(--line);padding-top:12px">
           <div class="small" style="font-weight:600">旧版进度迁移</div>
           <div class="tiny muted mt-4">
-            {{ hasLegacy ? '检测到旧版（site/ 静态版）进度数据：新版首次打开时已自动迁移其中的闪卡掌握度。' : '未检测到旧版静态站的进度数据。' }}
+            {{ hasLegacy ? '检测到旧版静态站进度数据：新版首次打开时已自动迁移其中的闪卡掌握度。' : '未检测到旧版静态站的进度数据。' }}
             <template v-if="store.migrated">当前数据已执行过迁移。</template>
           </div>
         </div>

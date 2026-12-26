@@ -93,8 +93,7 @@ python3 scripts/build_resources.py   # 扫描 resource/7上 生成资料目录 r
 ├── serve.py / serve.sh       # 本地服务器（SPA 回退 + /resource Range 206）
 ├── release.sh                # 云端构建并发布到 Nginx 目录（校验 → npm ci → build → 发布）
 ├── sync-resources.sh         # 本地执行：rsync 同步 resource/ 到云端项目目录
-├── resource/                 # 原始资料（gitignored）
-└── site/                     # 旧版纯静态站（保留作对照，可删除）
+└── resource/                 # 原始资料（gitignored，不随仓库分发）
 ```
 
 ## 内容数据约定（新增学段时参考）
@@ -107,7 +106,7 @@ python3 scripts/build_resources.py   # 扫描 resource/7上 生成资料目录 r
 ## 进度与隐私
 
 - 所有学习数据（闪卡掌握度、qstats、错题本、练习/模考记录、阅读页码）保存在浏览器 `localStorage` 的 `geo-atlas-v1`，不上传服务器。
-- 首次打开会自动迁移旧版静态站 `site/` 的进度（`geo-7a-final-v2` / `geo-7a-final-v1`）：闪卡掌握度（按 `legacyKey` 映射）与阅读页码。
+- 首次打开会自动迁移旧版静态站的进度（`localStorage` 旧键 `geo-7a-final-v2` / `geo-7a-final-v1`）：闪卡掌握度（按 `legacyKey` 映射）与阅读页码。
 - 换设备前请在「计划与设置」导出 JSON 备份，再在新设备导入。
 
 ## 发布到云端（方案 B：Nginx，资源与产物分离）
@@ -220,7 +219,7 @@ sudo nginx -t && sudo systemctl reload nginx
 
 ```bash
 # 云端：更新代码并发布
-cd /srv/geo-atlas && git pull && ./release.sh
+cd /root/paseo-agent/geography && git pull && ./release.sh
 
 # 本地：资料有新增/替换时同步
 ./sync-resources.sh
@@ -228,4 +227,4 @@ cd /srv/geo-atlas && git pull && ./release.sh
 
 ## 旧版说明
 
-`site/` 为第一阶段之前的纯静态版本（commit `ddd41eb`），其 `serve.py` 只服务旧站。新版统一由根目录 `serve.py` / `serve.sh` 启动；确认不再需要旧站后可删除 `site/`。
+旧版纯静态站 `site/` 已清理（如需回溯可查看 git 历史 commit `ddd41eb`）；新版统一由根目录 `serve.py` / `serve.sh` 在本地启动，云端由 `release.sh` 构建发布。

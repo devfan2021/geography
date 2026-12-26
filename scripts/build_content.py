@@ -200,7 +200,7 @@ def link_misconceptions(q, primary_topic):
 
 
 def hash_legacy(q, a):
-    """与旧版 site/js/app.js cardKey 完全一致的 djb2 + base36。"""
+    """与旧版静态站 app.js cardKey 完全一致的 djb2 + base36。"""
     h = 5381
     for ch in q + "|" + a:
         h = ((h * 33) ^ ord(ch)) & 0xFFFFFFFF
